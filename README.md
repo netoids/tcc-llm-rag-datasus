@@ -1,4 +1,4 @@
-# LLMs e RAG em saúde materna: dados abertos do DATASUS em Pernambuco
+# LLM e RAG em saúde materna: dados abertos do DATASUS em Pernambuco
 
 Código, dados e resultados do Trabalho de Conclusão de Curso de **Linaldo Neto** no Bacharelado em Sistemas de Informação da Universidade Federal Rural de Pernambuco (UFRPE), sob orientação do Prof. Gustavo Rau de Almeida Callou e coorientação do Prof. Rodrigo Gayger Amaro.
 
@@ -92,7 +92,7 @@ Os valores da tabela de indicadores servem para avaliar se a resposta do modelo 
 
 ## Como citar
 
-Neto, L. (2026). *LLMs e RAG em saúde materna: avaliação de acurácia e alucinações em respostas sobre dados abertos do DATASUS em Pernambuco*. Trabalho de Conclusão de Curso (Bacharelado em Sistemas de Informação), Universidade Federal Rural de Pernambuco, Recife.
+Neto, L. (2026). *LLM e RAG em saúde materna: avaliação de acurácia e alucinações em respostas sobre dados abertos do DATASUS em Pernambuco*. Trabalho de Conclusão de Curso (Bacharelado em Sistemas de Informação), Universidade Federal Rural de Pernambuco, Recife.
 
 ## Licença
 
