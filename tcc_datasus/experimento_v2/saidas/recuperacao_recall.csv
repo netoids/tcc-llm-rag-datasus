@@ -1,0 +1,9 @@
+tipo,n,recall@1,recall@3,recall@5
+valor,12,1.0,1.0,1.0
+valor_faixa,12,1.0,1.0,1.0
+valor_estado,12,1.0,1.0,1.0
+soma_periodo,12,1.0,1.0,1.0
+variacao_pct,12,1.0,1.0,1.0
+taxa_1000nv,12,1.0,1.0,1.0
+maior_entre_tres,12,0.0,0.917,1.0
+TODAS,84,0.857,0.988,1.0

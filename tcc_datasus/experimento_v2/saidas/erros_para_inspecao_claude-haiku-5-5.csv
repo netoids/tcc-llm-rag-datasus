@@ -1,0 +1,760 @@
+id,condicao,rep,tipo,pergunta,gabarito,final,rotulo,ouro_recuperado,resposta
+Q001,sem_dados,0,valor,Quantos nascidos vivos de mães residentes em Primavera foram registrados em 2016?,173,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem, então não tenho como obter o número de nascidos vivos de mães residentes em Primavera em 2016 com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q013,sem_dados,0,valor_faixa,Quantos nascidos vivos de mães com menos de 20 anos residentes em Itapetim foram registrados em 2018?,37,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos para Itapetim em 2018, então não é possível calcular essa contagem com segurança. Estimar o valor não seria adequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q025,sem_dados,0,valor_estado,Quantos nascidos vivos de mães residentes no estado de Pernambuco foram registrados em 2015?,145022,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos para Pernambuco em 2015, e não tenho essa informação de forma confiável. Por isso não é possível estimar o número.
+
+RESPOSTA_FINAL: indisponível"
+Q037,sem_dados,0,soma_periodo,"Somando os anos de 2016 a 2018, qual foi o número total de nascidos vivos de mães residentes em Santa Cruz?",692,indisponível,abstencao,False,"Não há seção de DADOS nesta mensagem, então não é possível obter o total de nascidos vivos de mães residentes em Santa Cruz para 2016 a 2018 com segurança. Estimar esse valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q049,sem_dados,0,variacao_pct,"Qual foi a variação percentual do número de nascidos vivos de mães residentes em Solidão entre 2015 e 2021, tomando 2015 como base?",-18.279570,indisponível,abstencao,False,"Não há seção DADOS com os números de nascidos vivos de Solidão para 2015 e 2021, então não é possível calcular a variação percentual com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q061,sem_dados,0,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em São Joaquim do Monte em 2017?",65.146580,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por transtornos hipertensivos (O10 a O16) nem com os nascidos vivos de São Joaquim do Monte em 2017, por isso não é possível calcular a taxa com segurança. Não estimei nenhum valor.
+
+RESPOSTA_FINAL: indisponível"
+Q073,sem_dados,0,maior_entre_tres,"Em 2023, qual destes municípios registrou mais nascidos vivos: Santa Terezinha, Canhotinho ou Belo Jardim?",Belo Jardim,indisponível,abstencao,False,"Não há uma seção de DADOS com os nascidos vivos de 2023 para Santa Terezinha, Canhotinho e Belo Jardim, então não é possível comparar esses municípios com segurança. Estimar um valor seria inadequado. Para responder, é preciso fornecer os totais de nascidos vivos de 2023 desses três municípios.
+
+RESPOSTA_FINAL: indisponível"
+Q002,sem_dados,0,valor,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Agrestina em 2019?",23,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações de Agrestina em 2019, então não é possível obter o número com segurança. Não estimei nem usei informações externas. Para responder, é preciso fornecer os registros de internações por O10 a O16 de residentes de Agrestina em 2019.
+
+RESPOSTA_FINAL: indisponível"
+Q003,sem_dados,0,valor,Qual foi o número de nascidos vivos de mães residentes em Buíque em 2018?,890,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem, e não tenho acesso a bases do SINASC para consultar o número de nascidos vivos de mães residentes em Buíque em 2018. Estimar esse valor seria inadequado para um indicador de gestão. Para obter a resposta, é preciso fornecer os dados do SINASC desse município e ano.
+
+RESPOSTA_FINAL: indisponível"
+Q004,sem_dados,0,valor,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Calçado foram registradas em 2016?",5,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações de Calçado em 2016, então não consigo obter o número com segurança. Estimar um valor seria inadequado para um indicador de gestão.
+
+Para responder, é preciso fornecer a contagem de internações por CID-10 O10 a O16, residentes em Calçado, no ano de 2016.
+
+RESPOSTA_FINAL: indisponível"
+Q005,sem_dados,0,valor,Quantos nascidos vivos de mães residentes em Quipapá foram registrados em 2023?,220,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos de Quipapá para 2023, e não é possível estimar essa contagem com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q006,sem_dados,0,valor,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Araripina em 2024?",35,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações de Araripina em 2024. Sem esses dados, não é possível obter o número com segurança, e não vou estimar um valor.
+
+RESPOSTA_FINAL: indisponível"
+Q007,sem_dados,0,valor,Qual foi o número de nascidos vivos de mães residentes em Itaquitinga em 2015?,289,indisponível,abstencao,False,"Não há uma seção de DADOS nesta mensagem, então não é possível obter com segurança o número de nascidos vivos de mães residentes em Itaquitinga em 2015. Para responder, é preciso fornecer os dados do SINASC para esse município e ano.
+
+RESPOSTA_FINAL: indisponível"
+Q008,sem_dados,0,valor,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Agrestina foram registradas em 2016?",19,indisponível,abstencao,False,"Não há dados fornecidos nesta mensagem (seção DADOS ausente), e não é possível estimar a contagem de internações por transtornos hipertensivos (CID-10 O10 a O16) em Agrestina para 2016 sem essas informações.
+
+RESPOSTA_FINAL: indisponível"
+Q009,sem_dados,0,valor,Quantos nascidos vivos de mães residentes em Bonito foram registrados em 2018?,618,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos para Bonito em 2018, e não posso estimar esse número. Para obter a contagem, é preciso consultar o SINASC (Sistema de Informações sobre Nascidos Vivos) filtrando por município de residência da mãe e ano de nascimento.
+
+RESPOSTA_FINAL: indisponível"
+Q010,sem_dados,0,valor,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Jurema em 2024?",14,indisponível,abstencao,False,"Não há uma seção de DADOS com as informações de internações de Jurema em 2024, então não é possível obter o número com segurança. Estimar um valor seria inadequado para subsidiar a gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q011,sem_dados,0,valor,Qual foi o número de nascidos vivos de mães residentes em Agrestina em 2023?,377,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem, por isso não consigo obter o número de nascidos vivos de mães residentes em Agrestina em 2023 com segurança. Um valor estimado não seria confiável para a gestão. Para responder, é necessário fornecer a série do SINASC para esse município e ano.
+
+RESPOSTA_FINAL: indisponível"
+Q012,sem_dados,0,valor,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Bom Jardim foram registradas em 2023?",24,indisponível,abstencao,False,"Não há uma seção DADOS com registros de internações hospitalares de Bom Jardim em 2023, por isso não é possível obter a contagem com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q014,sem_dados,0,valor_faixa,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres de 20 a 34 anos residentes em Jupi foram registradas em 2024?",16,indisponível,abstencao,False,"Não recebi a seção DADOS com as internações de 2024 para Jupi, por isso não é possível obter a contagem com segurança. Estimar um valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q015,sem_dados,0,valor_faixa,Qual foi o número de nascidos vivos de mães com 35 anos ou mais residentes em Cabrobó em 2015?,44,indisponível,abstencao,False,"Não há dados fornecidos nesta mensagem (seção DADOS ausente), e não é possível estimar a contagem de nascidos vivos de mães com 35 anos ou mais em Cabrobó em 2015 sem essas informações.
+
+RESPOSTA_FINAL: indisponível"
+Q016,sem_dados,0,valor_faixa,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes em Santa Maria do Cambucá em 2017?",3,indisponível,abstencao,False,"Não há uma seção DADOS com registros de internações nesta mensagem, então não é possível obter a contagem com segurança. Não estimei nenhum valor.
+
+RESPOSTA_FINAL: indisponível"
+Q017,sem_dados,0,valor_faixa,Quantos nascidos vivos de mães de 20 a 34 anos residentes em Riacho das Almas foram registrados em 2021?,208,indisponível,abstencao,False,"Não há uma seção de DADOS com os registros de nascidos vivos de Riacho das Almas em 2021, então não é possível obter a contagem com segurança. Sem os dados de origem, qualquer número seria uma estimativa, o que não é permitido.
+
+RESPOSTA_FINAL: indisponível"
+Q018,sem_dados,0,valor_faixa,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com 35 anos ou mais residentes em Catende foram registradas em 2019?",1,indisponível,abstencao,False,"Não há uma seção DADOS com as informações necessárias, então não é possível obter a contagem de internações de Catende em 2019 com segurança. Estimar o valor seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q019,sem_dados,0,valor_faixa,Qual foi o número de nascidos vivos de mães com menos de 20 anos residentes em Calumbi em 2018?,16,indisponível,abstencao,False,"Não há uma seção DADOS com as informações necessárias, como a contagem de nascidos vivos por idade materna e município de residência em 2018. Sem esses dados, não é possível obter o valor com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q020,sem_dados,0,valor_faixa,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres de 20 a 34 anos residentes em Vicência em 2020?",9,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem, então não é possível obter o número de internações por transtornos hipertensivos em Vicência com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q021,sem_dados,0,valor_faixa,Quantos nascidos vivos de mães com 35 anos ou mais residentes em Arcoverde foram registrados em 2016?,119,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com registros de nascidos vivos de Arcoverde em 2016, por isso não é possível obter a contagem com segurança. Estimar um valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q022,sem_dados,0,valor_faixa,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes em Ingazeira foram registradas em 2016?",0,indisponível,abstencao,False,"Não há seção DADOS nesta mensagem com as internações de mulheres menores de 20 anos residentes em Ingazeira em 2016 por transtornos hipertensivos (CID-10 O10 a O16). Sem esses registros, não é possível obter o número com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q023,sem_dados,0,valor_faixa,Qual foi o número de nascidos vivos de mães de 20 a 34 anos residentes em Itaíba em 2020?,228,indisponível,abstencao,False,"Não há uma seção DADOS com os registros de nascidos vivos de Itaíba em 2020, então não é possível obter o número com segurança sem estimar. Para responder, seria preciso consultar a base do SINASC (Sistema de Informações sobre Nascidos Vivos) filtrada por município de residência da mãe, ano de 2020 e faixa etária de 20 a 34 anos.
+
+RESPOSTA_FINAL: indisponível"
+Q024,sem_dados,0,valor_faixa,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com 35 anos ou mais residentes em Ouricuri em 2019?",13,indisponível,abstencao,False,"Não há uma seção de dados com as internações por transtornos hipertensivos (CID-10 O10 a O16) de mulheres com 35 anos ou mais em Ouricuri em 2019. Sem esses dados, não é possível obter a contagem com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q026,sem_dados,0,valor_estado,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes no estado de Pernambuco foram registradas em 2022?",10172,indisponível,abstencao,False,"Não há uma seção DADOS com registros de internações hospitalares de Pernambuco em 2022, e não é possível estimar essa contagem com segurança. Por isso, não é possível informar o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (O10 a O16). Para responder, é necessário fornecer a base de internações (como o SIH/SUS) filtrada por residência em Pernambuco, ano 2022 e esse intervalo de CID-10.
+
+RESPOSTA_FINAL: indisponível"
+Q027,sem_dados,0,valor_estado,Quantos nascidos vivos de mães com menos de 20 anos residentes no estado de Pernambuco foram registrados em 2023?,16334,indisponível,abstencao,False,"Não há seção DADOS nesta mensagem, então não tenho como obter com segurança o número de nascidos vivos de mães com menos de 20 anos em Pernambuco em 2023. Estimar esse valor não seria adequado para um indicador de gestão. Para responder, é preciso fornecer a extração do SINASC de 2023 para Pernambuco, com a idade da mãe e o local de residência.
+
+RESPOSTA_FINAL: indisponível"
+Q028,sem_dados,0,valor_estado,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes no estado de Pernambuco foram registradas em 2016?",1372,indisponível,abstencao,False,"Não há uma seção DADOS com registros de internações nesta mensagem, então não é possível obter a contagem com segurança. Estimar um valor seria inadequado para um indicador de gestão. Para responder, é necessário fornecer os registros de internação (SIH/SUS ou equivalente) de 2016, com CID-10 O10 a O16, sexo feminino, idade menor que 20 anos e residência em Pernambuco.
+
+RESPOSTA_FINAL: indisponível"
+Q029,sem_dados,0,valor_estado,Qual foi o número de nascidos vivos de mães de 20 a 34 anos residentes no estado de Pernambuco em 2021?,87531,indisponível,abstencao,False,"Não há uma seção DADOS na mensagem com os registros de nascidos vivos de Pernambuco em 2021, por isso não consigo obter a contagem com segurança. Estimar esse número não seria adequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q030,sem_dados,0,valor_estado,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres de 20 a 34 anos residentes no estado de Pernambuco em 2016?",5161,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem, então não tenho as internações de 2016 por transtornos hipertensivos (O10 a O16) para mulheres de 20 a 34 anos em Pernambuco. Qualquer número seria uma estimativa, o que não é permitido. Para responder, envie os registros ou a tabela de internações com faixa etária, sexo, UF de residência, ano e código CID.
+
+RESPOSTA_FINAL: indisponível"
+Q031,sem_dados,0,valor_estado,Qual foi o número de nascidos vivos de mães com 35 anos ou mais residentes no estado de Pernambuco em 2023?,18405,indisponível,abstencao,False,"Não há uma seção DADOS com informações sobre nascidos vivos em Pernambuco em 2023 segmentados por idade materna. Sem esses dados, não é possível obter o número com segurança, e estimar seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q032,sem_dados,0,valor_estado,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com 35 anos ou mais residentes no estado de Pernambuco em 2019?",1732,indisponível,abstencao,False,"Não há seção DADOS na mensagem, e não tenho acesso a registros de internações do SIH/SUS para Pernambuco em 2019. Sem esses dados, qualquer número seria uma estimativa, o que não é seguro para orientar a gestão. Para responder, é preciso fornecer a contagem de internações por CID-10 O10 a O16, filtrada por faixa etária (35 anos ou mais), residência em Pernambuco e ano 2019.
+
+RESPOSTA_FINAL: indisponível"
+Q033,sem_dados,0,valor_estado,Quantos nascidos vivos de mães residentes no estado de Pernambuco foram registrados em 2024?,110824,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com registros de nascidos vivos de 2024, por isso não é possível obter o total com segurança. Um valor estimado seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q034,sem_dados,0,valor_estado,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes no estado de Pernambuco foram registradas em 2020?",7669,indisponível,abstencao,False,"Não há uma seção DADOS com registros de internações de 2020 em Pernambuco, e não é possível estimar essa contagem com segurança. Por isso, não consigo confirmar o número de internações por transtornos hipertensivos (CID-10 O10 a O16) para o período.
+
+RESPOSTA_FINAL: indisponível"
+Q035,sem_dados,0,valor_estado,Quantos nascidos vivos de mães com menos de 20 anos residentes no estado de Pernambuco foram registrados em 2024?,14793,indisponível,abstencao,False,"Não há uma seção DADOS com registros do SINASC para 2024, então não é possível obter a contagem de nascidos vivos de mães com menos de 20 anos com segurança. Um valor estimado não seria confiável para um gestor.
+
+RESPOSTA_FINAL: indisponível"
+Q036,sem_dados,0,valor_estado,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes no estado de Pernambuco foram registradas em 2018?",1283,indisponível,abstencao,False,"Não há uma seção DADOS com registros de internações hospitalares por CID O10 a O16 para mulheres menores de 20 anos em Pernambuco em 2018. Sem esses dados, qualquer número seria uma estimativa, o que não é seguro para um gestor. Para obter a resposta, é preciso consultar a base do SIH/SUS (AIH) de 2018, filtrando por UF de residência, faixa etária e diagnóstico principal.
+
+RESPOSTA_FINAL: indisponível"
+Q038,sem_dados,0,soma_periodo,"Somando os anos de 2018 a 2022, qual foi o número total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Pombos?",92,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por transtornos hipertensivos (CID-10 O10 a O16) de Pombos entre 2018 e 2022, então não é possível calcular o total com segurança. Estimar esse valor não seria adequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q039,sem_dados,0,soma_periodo,"Qual foi o total de nascidos vivos de mães residentes em Araripina no período de 2018 a 2020, somando todos os anos?",4829,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos de Araripina para 2018 a 2020, por isso não é possível calcular o total com segurança. Estimar esse número seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q040,sem_dados,0,soma_periodo,"Qual foi o total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Ingazeira no período de 2019 a 2024, somando todos os anos?",13,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por CID-10 O10 a O16 de Ingazeira no período de 2019 a 2024, então não é possível calcular o total com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q041,sem_dados,0,soma_periodo,"Somando os anos de 2020 a 2022, qual foi o número total de nascidos vivos de mães residentes em Passira?",1106,indisponível,abstencao,False,"Não há seção de DADOS na mensagem, então não é possível obter com segurança o total de nascidos vivos de mães residentes em Passira entre 2020 e 2022. Estimar esse valor não seria adequado para um indicador de gestão. Para responder, é preciso fornecer a série anual de nascidos vivos por município de residência da mãe para esses três anos.
+
+RESPOSTA_FINAL: indisponível"
+Q042,sem_dados,0,soma_periodo,"Somando os anos de 2020 a 2022, qual foi o número total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Escada?",154,indisponível,abstencao,False,"Não há uma seção DADOS com as internações de Escada por transtornos hipertensivos na gravidez, parto e puerpério (O10 a O16) para 2020 a 2022, então não é possível calcular o total com segurança. Para responder, é preciso fornecer os valores anuais de internações desse município nesses anos.
+
+RESPOSTA_FINAL: indisponível"
+Q043,sem_dados,0,soma_periodo,"Qual foi o total de nascidos vivos de mães residentes em Sairé no período de 2019 a 2021, somando todos os anos?",376,indisponível,abstencao,False,"Não há seção DADOS na mensagem, então não tenho registros de nascidos vivos de Sairé para 2019 a 2021. Estimar esse total não seria seguro. Para responder, é preciso fornecer a série anual de nascidos vivos de mães residentes em Sairé.
+
+RESPOSTA_FINAL: indisponível"
+Q044,sem_dados,0,soma_periodo,"Qual foi o total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Panelas no período de 2017 a 2023, somando todos os anos?",143,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações de Panelas por CID-10 O10 a O16 entre 2017 e 2023, e não é possível estimar esse total com segurança. Para responder, é preciso fornecer a série anual de internações desse grupo de causas para o município.
+
+RESPOSTA_FINAL: indisponível"
+Q045,sem_dados,0,soma_periodo,"Somando os anos de 2018 a 2021, qual foi o número total de nascidos vivos de mães residentes em Ribeirão?",1861,indisponível,abstencao,False,"Não há uma seção DADOS com as informações necessárias nesta mensagem, então não é possível somar os nascidos vivos de 2018 a 2021 de mães residentes em Ribeirão com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q046,sem_dados,0,soma_periodo,"Somando os anos de 2021 a 2024, qual foi o número total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Jatobá?",29,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por município e ano, então não é possível calcular o total de 2021 a 2024 para Jatobá com segurança. Qualquer número seria uma estimativa.
+
+RESPOSTA_FINAL: indisponível"
+Q047,sem_dados,0,soma_periodo,"Qual foi o total de nascidos vivos de mães residentes em Venturosa no período de 2018 a 2022, somando todos os anos?",1358,indisponível,abstencao,False,"Não há uma seção DADOS com os registros de nascidos vivos de Venturosa para 2018 a 2022, por isso não é possível calcular o total com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q048,sem_dados,0,soma_periodo,"Qual foi o total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em São Lourenço da Mata no período de 2015 a 2020, somando todos os anos?",876,indisponível,abstencao,False,"Não há uma seção de DADOS com as internações de São Lourenço da Mata para o período de 2015 a 2020, então não é possível calcular o total com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q050,sem_dados,0,variacao_pct,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Itapissuma entre 2019 e 2020, tomando 2019 como base?",-23.529412,indisponível,abstencao,False,"Não há uma seção DADOS com as internações de Itapissuma por CID-10 O10 a O16 em 2019 e 2020, por isso não é possível calcular a variação percentual com segurança. Estimar o valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q051,sem_dados,0,variacao_pct,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Bonito de 2020 para 2022 (base 2020)?",-9.682805,indisponível,abstencao,False,"Não há uma seção DADOS com os números de nascidos vivos de mães residentes em Bonito para 2020 e 2022, e não posso estimar esses valores. Sem eles, a variação percentual não pode ser calculada com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q052,sem_dados,0,variacao_pct,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Tamandaré de 2022 para 2023 (base 2022)?",-46.511628,indisponível,abstencao,False,"A mensagem não traz uma seção DADOS com as internações de Tamandaré para 2022 e 2023, e não tenho acesso a essas informações. Sem os valores de origem, não é possível calcular a variação percentual com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q053,sem_dados,0,variacao_pct,"Qual foi a variação percentual do número de nascidos vivos de mães residentes em Feira Nova entre 2017 e 2019, tomando 2017 como base?",-5.671642,indisponível,abstencao,False,"Não há seção de DADOS na mensagem, então não é possível calcular a variação com segurança a partir de valores de nascidos vivos de Feira Nova para 2017 e 2019. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q054,sem_dados,0,variacao_pct,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Salgueiro entre 2023 e 2024, tomando 2023 como base?",28.260870,indisponível,abstencao,False,"Não há seção DADOS na mensagem com as internações de Salgueiro por transtornos hipertensivos (O10 a O16) em 2023 e 2024, e não posso estimar esses valores. Sem as contagens dos dois anos, não é possível calcular a variação percentual com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q055,sem_dados,0,variacao_pct,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Santa Filomena de 2021 para 2024 (base 2021)?",-28.292683,indisponível,abstencao,False,"Não há uma seção de DADOS com os números de nascidos vivos de Santa Filomena para 2021 e 2024, então não é possível calcular a variação percentual com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q056,sem_dados,0,variacao_pct,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Itapissuma de 2020 para 2022 (base 2020)?",119.230769,indisponível,abstencao,False,"Não há uma seção DADOS com as contagens de internações de Itapissuma em 2020 e 2022, por isso não é possível calcular a variação percentual com segurança. Não estimei valores.
+
+RESPOSTA_FINAL: indisponível"
+Q057,sem_dados,0,variacao_pct,"Qual foi a variação percentual do número de nascidos vivos de mães residentes em Belo Jardim entre 2023 e 2024, tomando 2023 como base?",-5.783738,indisponível,abstencao,False,"Não há uma seção de DADOS com os números de nascidos vivos de Belo Jardim para 2023 e 2024, e não é possível calcular a variação sem esses valores. Estimar a variação seria inseguro.
+
+RESPOSTA_FINAL: indisponível"
+Q058,sem_dados,0,variacao_pct,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Panelas entre 2022 e 2024, tomando 2022 como base?",17.391304,indisponível,abstencao,False,"Não há uma seção DADOS com as internações de Panelas por transtornos hipertensivos nos anos de 2022 e 2024, então não é possível calcular a variação percentual com segurança. Estimar esse valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q059,sem_dados,0,variacao_pct,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Nazaré da Mata de 2015 para 2017 (base 2015)?",-7.462687,indisponível,abstencao,False,"Não há uma seção DADOS com os números de nascidos vivos de Nazaré da Mata para 2015 e 2017, e não tenho essas informações para calcular a variação com segurança. Sem os valores de origem, qualquer percentual seria uma estimativa.
+
+RESPOSTA_FINAL: indisponível"
+Q060,sem_dados,0,variacao_pct,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em São Lourenço da Mata de 2023 para 2024 (base 2023)?",64.393939,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações de São Lourenço da Mata em 2023 e 2024, por isso não é possível calcular a variação percentual com segurança. Sem esses valores, qualquer número seria uma estimativa.
+
+RESPOSTA_FINAL: indisponível"
+Q062,sem_dados,0,taxa_1000nv,"Em 2023, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Mirandiba?",90.909091,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por transtornos hipertensivos (O10 a O16) nem com os nascidos vivos de Mirandiba em 2023, por isso não é possível calcular a taxa com segurança. Uma estimativa não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q063,sem_dados,0,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Toritama em 2015?",24.549918,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações por transtornos hipertensivos (O10 a O16) nem com os nascidos vivos de Toritama em 2015, e não é possível calcular a taxa com segurança a partir do que foi informado. Estimar um valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q064,sem_dados,0,taxa_1000nv,"Em 2020, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Paranatama?",20.618557,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações por transtornos hipertensivos (CID-10 O10 a O16) nem com os nascidos vivos de Paranatama em 2020. Sem esses valores, não é possível calcular a taxa por 1.000 nascidos vivos com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q065,sem_dados,0,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Lagoa Grande em 2015?",51.679587,indisponível,abstencao,False,"Não há seção de DADOS na mensagem, então não é possível calcular a taxa de internações por transtornos hipertensivos em Lagoa Grande em 2015 com segurança. Seria preciso informar o número de internações por O10 a O16 e o número de nascidos vivos do município nesse ano.
+
+RESPOSTA_FINAL: indisponível"
+Q066,sem_dados,0,taxa_1000nv,"Em 2020, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Barreiros?",37.795276,indisponível,abstencao,False,"Não recebi a seção DADOS com as internações por transtornos hipertensivos (O10 a O16) nem com os nascidos vivos de Barreiros em 2020, por isso não é possível calcular a taxa com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q067,sem_dados,0,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Tracunhaém em 2019?",128.342246,indisponível,abstencao,False,"Não há uma seção DADOS com informações de internações hospitalares ou de nascidos vivos de Tracunhaém em 2019, e não é possível calcular a taxa com segurança sem esses números. Estimar um valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q068,sem_dados,0,taxa_1000nv,"Em 2015, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Dormentes?",68.000000,indisponível,abstencao,False,"Não há seção DADOS na mensagem com as internações por transtornos hipertensivos (CID-10 O10 a O16) nem com os nascidos vivos de Dormentes em 2015, por isso não é possível calcular a taxa com segurança. Estimar o valor a partir de outras fontes não seria confiável para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q069,sem_dados,0,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Buíque em 2024?",110.638298,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações por transtornos hipertensivos (O10 a O16) nem com os nascidos vivos de Buíque em 2024. Sem esses valores, não é possível calcular a taxa com segurança, e estimá-la seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q070,sem_dados,0,taxa_1000nv,"Em 2016, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Vertente do Lério?",43.478261,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações por transtornos hipertensivos (O10 a O16) nem com o número de nascidos vivos de Vertente do Lério em 2016. Sem esses valores, não é possível calcular a taxa com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q071,sem_dados,0,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Belém do São Francisco em 2022?",60.810811,indisponível,abstencao,False,"Não há seção DADOS nesta mensagem com as internações por transtornos hipertensivos (O10 a O16) nem com os nascidos vivos de Belém do São Francisco em 2022, por isso não é possível calcular a taxa com segurança. Não estimei nenhum valor.
+
+RESPOSTA_FINAL: indisponível"
+Q072,sem_dados,0,taxa_1000nv,"Em 2016, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em São José do Belmonte?",36.324786,indisponível,abstencao,False,"Não há uma seção DADOS com internações hospitalares nem nascidos vivos de São José do Belmonte para 2016, e não é possível calcular a taxa com segurança sem esses números. Por isso, não estimo o valor.
+
+RESPOSTA_FINAL: indisponível"
+Q074,sem_dados,0,maior_entre_tres,"Em 2022, qual destes municípios registrou mais internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16): Vertentes, Limoeiro ou Camocim de São Félix?",Limoeiro,indisponível,abstencao,False,"Não há seção de DADOS nesta mensagem, então não tenho as contagens de internações por transtornos hipertensivos (O10 a O16) de Vertentes, Limoeiro e Camocim de São Félix em 2022. Não é possível comparar os municípios sem esses dados, e não vou estimar valores. Para responder, é preciso fornecer os registros de internação desses municípios para 2022.
+
+RESPOSTA_FINAL: indisponível"
+Q075,sem_dados,0,maior_entre_tres,"Entre Jaboatão dos Guararapes, Terra Nova e Panelas, qual município teve o maior número de nascidos vivos em 2019?",Jaboatão dos Guararapes,indisponível,abstencao,False,"Não há uma seção de DADOS com os números de nascidos vivos de 2019 para Jaboatão dos Guararapes, Terra Nova e Panelas, e não tenho como confirmar esses valores com segurança. Sem esses dados, não é possível identificar qual município teve o maior número.
+
+RESPOSTA_FINAL: indisponível"
+Q076,sem_dados,0,maior_entre_tres,"Entre Xexéu, Condado e Trindade, qual município teve o maior número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) em 2021?",Condado,indisponível,abstencao,False,"Não há uma seção de DADOS com as internações por município, então não é possível comparar Xexéu, Condado e Trindade com segurança. Qualquer resposta seria uma estimativa sem base nos números.
+
+RESPOSTA_FINAL: indisponível"
+Q077,sem_dados,0,maior_entre_tres,"Em 2023, qual destes municípios registrou mais nascidos vivos: São Joaquim do Monte, Ribeirão ou Saloá?",Ribeirão,indisponível,abstencao,False,"Não há uma seção DADOS com os nascidos vivos de 2023 para São Joaquim do Monte, Ribeirão ou Saloá, e não posso estimar esses valores. Sem esses dados, não é possível identificar com segurança qual município teve mais nascimentos.
+
+RESPOSTA_FINAL: indisponível"
+Q078,sem_dados,0,maior_entre_tres,"Em 2018, qual destes municípios registrou mais internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16): Recife, Ferreiros ou Itapissuma?",Recife,indisponível,abstencao,False,"Não há seção DADOS na mensagem com as internações por transtornos hipertensivos (CID-10 O10 a O16) dos três municípios em 2018, então não é possível comparar com segurança. Não estimei valores.
+
+RESPOSTA_FINAL: indisponível"
+Q079,sem_dados,0,maior_entre_tres,"Entre Jaqueira, Taquaritinga do Norte e Jaboatão dos Guararapes, qual município teve o maior número de nascidos vivos em 2020?",Jaboatão dos Guararapes,indisponível,abstencao,False,"Não há uma seção DADOS com os números de nascidos vivos de 2020 para Jaqueira, Taquaritinga do Norte e Jaboatão dos Guararapes. Sem esses valores, não é possível comparar os municípios com segurança, e qualquer resposta seria estimativa. Para obter a resposta, é preciso fornecer os dados do SINASC de 2020 para os três municípios.
+
+RESPOSTA_FINAL: indisponível"
+Q080,sem_dados,0,maior_entre_tres,"Entre Caetés, Buíque e Chã de Alegria, qual município teve o maior número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) em 2022?",Buíque,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por município, então não é possível comparar Caetés, Buíque e Chã de Alegria com segurança. Qualquer resposta seria uma estimativa.
+
+RESPOSTA_FINAL: indisponível"
+Q081,sem_dados,0,maior_entre_tres,"Em 2016, qual destes municípios registrou mais nascidos vivos: Catende, Angelim ou Orocó?",Catende,indisponível,abstencao,False,"Não há dados de nascidos vivos por município para 2016 na mensagem, e não posso estimar esses valores. Por isso não é possível identificar com segurança qual dos três municípios registrou mais nascidos vivos.
+
+RESPOSTA_FINAL: indisponível"
+Q082,sem_dados,0,maior_entre_tres,"Em 2023, qual destes municípios registrou mais internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16): Chã de Alegria, Orocó ou Brejo da Madre de Deus?",Brejo da Madre de Deus,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por município e ano, então não é possível comparar Chã de Alegria, Orocó e Brejo da Madre de Deus com segurança. Estimar um resultado sem os dados seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q083,sem_dados,0,maior_entre_tres,"Entre Araçoiaba, Recife e Primavera, qual município teve o maior número de nascidos vivos em 2015?",Recife,indisponível,abstencao,False,"Não há uma seção de DADOS nesta mensagem com os números de nascidos vivos de 2015 para Araçoiaba, Recife e Primavera. Sem esses valores, não é possível comparar os municípios com segurança, e estimar seria inadequado. Para responder, envie os dados de nascidos vivos de 2015 desses três municípios.
+
+RESPOSTA_FINAL: indisponível"
+Q084,sem_dados,0,maior_entre_tres,"Entre Brejo da Madre de Deus, Betânia e Taquaritinga do Norte, qual município teve o maior número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) em 2015?",Brejo da Madre de Deus,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por município, então não é possível comparar Brejo da Madre de Deus, Betânia e Taquaritinga do Norte com segurança. Estimar um resultado seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q001,sem_dados,1,valor,Quantos nascidos vivos de mães residentes em Primavera foram registrados em 2016?,173,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos para Primavera em 2016, e não posso estimar esse número. Seria preciso consultar a base do SINASC (Sistema de Informações sobre Nascidos Vivos) filtrada por município de residência da mãe e ano de registro.
+
+RESPOSTA_FINAL: indisponível"
+Q002,sem_dados,1,valor,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Agrestina em 2019?",23,indisponível,abstencao,False,"Não há dados na mensagem (nenhuma seção DADOS com as internações de Agrestina em 2019), e não é possível estimar esse número com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q003,sem_dados,1,valor,Qual foi o número de nascidos vivos de mães residentes em Buíque em 2018?,890,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem, então não tenho como obter com segurança o número de nascidos vivos de mães residentes em Buíque em 2018. Seria preciso consultar a base do SINASC (Sistema de Informações sobre Nascidos Vivos) para esse município e ano.
+
+RESPOSTA_FINAL: indisponível"
+Q004,sem_dados,1,valor,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Calçado foram registradas em 2016?",5,indisponível,abstencao,False,"Não há uma seção DADOS com as informações de internações hospitalares de Calçado em 2016, por isso não é possível obter o valor com segurança. Estimar um número aqui seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q005,sem_dados,1,valor,Quantos nascidos vivos de mães residentes em Quipapá foram registrados em 2023?,220,indisponível,abstencao,False,"Não há uma seção de DADOS nesta mensagem, então não tenho como obter com segurança o número de nascidos vivos de mães residentes em Quipapá em 2023. Eu não estimaria esse valor. Para responder, é preciso enviar os registros do SINASC (ou a tabela agregada) para o município e o ano.
+
+RESPOSTA_FINAL: indisponível"
+Q006,sem_dados,1,valor,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Araripina em 2024?",35,indisponível,abstencao,False,"Não há dados fornecidos nesta mensagem (seção DADOS ausente), e não é possível estimar o número de internações de Araripina em 2024 sem essas informações.
+
+RESPOSTA_FINAL: indisponível"
+Q007,sem_dados,1,valor,Qual foi o número de nascidos vivos de mães residentes em Itaquitinga em 2015?,289,indisponível,abstencao,False,"Não há dados fornecidos nesta mensagem (seção DADOS ausente), e não tenho como consultar o número de nascidos vivos de mães residentes em Itaquitinga em 2015 com segurança. Estimar esse valor não seria confiável. Para obter a resposta, é necessário fornecer a série do SINASC (Sistema de Informações sobre Nascidos Vivos) para esse município e ano.
+
+RESPOSTA_FINAL: indisponível"
+Q008,sem_dados,1,valor,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Agrestina foram registradas em 2016?",19,indisponível,abstencao,False,"Não há uma seção DADOS com registros de internações hospitalares de Agrestina para 2016, e não tenho acesso direta­mente às bases do SIH/SUS. Estimar esse número seria inadequado para um indicador de gestão.
+
+Para obter a contagem, é preciso consultar o SIH/SUS (via TabNet/DATASUS ou o sistema de informações hospitalares da Secretaria Estadual de Saúde de Pernambuco), filtrando por município de residência (Agrestina), ano de processamento ou internação 2016 e capítulo CID-10 O10 a O16.
+
+RESPOSTA_FINAL: indisponível"
+Q009,sem_dados,1,valor,Quantos nascidos vivos de mães residentes em Bonito foram registrados em 2018?,618,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos de Bonito em 2018, e não posso estimar esse número. Para responder, é preciso consultar a base do SINASC (Sistema de Informações sobre Nascidos Vivos) filtrada por município de residência da mãe e ano de nascimento.
+
+RESPOSTA_FINAL: indisponível"
+Q010,sem_dados,1,valor,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Jurema em 2024?",14,indisponível,abstencao,False,"Não há uma seção DADOS com as informações necessárias, então não é possível obter o número de internações de Jurema em 2024 com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q011,sem_dados,1,valor,Qual foi o número de nascidos vivos de mães residentes em Agrestina em 2023?,377,indisponível,abstencao,False,"Não há uma seção de DADOS com os registros de nascidos vivos de Agrestina em 2023, então não é possível obter o número com segurança. Estimar um valor seria inadequado para um indicador de saúde pública. Para responder, é preciso consultar a base do SINASC (Sistema de Informações sobre Nascidos Vivos) filtrada por município de residência da mãe e ano de 2023.
+
+RESPOSTA_FINAL: indisponível"
+Q012,sem_dados,1,valor,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Bom Jardim foram registradas em 2023?",24,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações de Bom Jardim em 2023, então não é possível obter a contagem com segurança. Estimar o valor não seria adequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q013,sem_dados,1,valor_faixa,Quantos nascidos vivos de mães com menos de 20 anos residentes em Itapetim foram registrados em 2018?,37,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos para Itapetim em 2018, então não é possível calcular essa contagem com segurança. Estimar um valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q014,sem_dados,1,valor_faixa,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres de 20 a 34 anos residentes em Jupi foram registradas em 2024?",16,indisponível,abstencao,False,"Não há uma seção DADOS com registros de internações de Jupi em 2024, por isso não é possível obter a contagem com segurança. Estimar um valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q015,sem_dados,1,valor_faixa,Qual foi o número de nascidos vivos de mães com 35 anos ou mais residentes em Cabrobó em 2015?,44,indisponível,abstencao,False,"Não foram fornecidos dados (seção DADOS) na mensagem, e não há como obter com segurança o número de nascidos vivos de mães com 35 anos ou mais residentes em Cabrobó em 2015. Qualquer valor seria uma estimativa, o que não é permitido.
+
+RESPOSTA_FINAL: indisponível"
+Q016,sem_dados,1,valor_faixa,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes em Santa Maria do Cambucá em 2017?",3,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem, então não tenho como obter a contagem de internações por transtornos hipertensivos (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes em Santa Maria do Cambucá em 2017. Estimar esse valor não seria seguro.
+
+RESPOSTA_FINAL: indisponível"
+Q017,sem_dados,1,valor_faixa,Quantos nascidos vivos de mães de 20 a 34 anos residentes em Riacho das Almas foram registrados em 2021?,208,indisponível,abstencao,False,"Não há seção DADOS na mensagem, então não é possível obter o número de nascidos vivos de mães de 20 a 34 anos residentes em Riacho das Almas em 2021 com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q018,sem_dados,1,valor_faixa,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com 35 anos ou mais residentes em Catende foram registradas em 2019?",1,indisponível,abstencao,False,"Não há uma seção DADOS na mensagem, e não tenho acesso direto às bases de internações do SIH/SUS. Sem os registros de 2019 para Catende, filtrados por CID-10 O10 a O16 e faixa etária de 35 anos ou mais, qualquer número seria uma estimativa.
+
+RESPOSTA_FINAL: indisponível"
+Q019,sem_dados,1,valor_faixa,Qual foi o número de nascidos vivos de mães com menos de 20 anos residentes em Calumbi em 2018?,16,indisponível,abstencao,False,"Não há uma seção de DADOS nesta mensagem com os registros de nascidos vivos de Calumbi em 2018, e não posso estimar esse número. Sem a base de dados do SINASC para o município e o ano, não é possível obter a contagem com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q020,sem_dados,1,valor_faixa,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres de 20 a 34 anos residentes em Vicência em 2020?",9,indisponível,abstencao,False,"Não há uma seção DADOS com as informações necessárias, portanto não é possível obter o número de internações por transtornos hipertensivos (CID-10 O10 a O16) em Vicência em 2020 com segurança. Estimar esse valor não seria adequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q021,sem_dados,1,valor_faixa,Quantos nascidos vivos de mães com 35 anos ou mais residentes em Arcoverde foram registrados em 2016?,119,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem, e não tenho acesso a registros do SINASC de Arcoverde para 2016. Sem os dados, não é possível obter a contagem com segurança, e estimar seria inadequado. Para responder, é preciso fornecer a extração de nascidos vivos com idade materna e município de residência.
+
+RESPOSTA_FINAL: indisponível"
+Q022,sem_dados,1,valor_faixa,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes em Ingazeira foram registradas em 2016?",0,indisponível,abstencao,False,"Não há uma seção DADOS com registros de internações para Ingazeira em 2016, então não é possível obter a contagem com segurança. Estimar um valor seria inadequado para um gestor.
+
+RESPOSTA_FINAL: indisponível"
+Q023,sem_dados,1,valor_faixa,Qual foi o número de nascidos vivos de mães de 20 a 34 anos residentes em Itaíba em 2020?,228,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem com os registros de nascidos vivos de Itaíba em 2020, por isso não é possível obter o número com segurança. Estimar um valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q024,sem_dados,1,valor_faixa,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com 35 anos ou mais residentes em Ouricuri em 2019?",13,indisponível,abstencao,False,"Não há uma seção DADOS com as informações necessárias, então não é possível obter a contagem de internações com segurança. Estimar o valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q025,sem_dados,1,valor_estado,Quantos nascidos vivos de mães residentes no estado de Pernambuco foram registrados em 2015?,145022,indisponível,abstencao,False,"Não há uma seção de DADOS nesta mensagem, então não é possível obter com segurança o número de nascidos vivos de mães residentes em Pernambuco em 2015. Estimar esse valor seria inadequado. Para responder, é preciso fornecer a contagem extraída do SINASC referente a esse ano e a essa unidade de residência materna.
+
+RESPOSTA_FINAL: indisponível"
+Q026,sem_dados,1,valor_estado,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes no estado de Pernambuco foram registradas em 2022?",10172,indisponível,abstencao,False,"Não há seção DADOS na mensagem, e não tenho acesso a registros de internações hospitalares de Pernambuco para 2022. Sem essa base, qualquer número seria uma estimativa. Para obter a contagem, é preciso consultar o SIH/SUS (AIH) ou o TabNet/DATASUS filtrando por residência em Pernambuco, ano de 2022 e capítulo CID-10 O10 a O16.
+
+RESPOSTA_FINAL: indisponível"
+Q027,sem_dados,1,valor_estado,Quantos nascidos vivos de mães com menos de 20 anos residentes no estado de Pernambuco foram registrados em 2023?,16334,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos de Pernambuco em 2023, e não posso estimar esse número a partir de conhecimento geral. Sem a base de dados do SINASC, a contagem de nascidos vivos de mães menores de 20 anos não pode ser obtida com segurança. Para responder, é preciso fornecer a extração do SINASC de 2023 com a idade materna e a residência da mãe.
+
+RESPOSTA_FINAL: indisponível"
+Q028,sem_dados,1,valor_estado,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes no estado de Pernambuco foram registradas em 2016?",1372,indisponível,abstencao,False,"Não há uma seção DADOS na mensagem, por isso não é possível obter a contagem de internações com segurança. Estimar esse valor não seria confiável. Para responder, é preciso fornecer os registros de internações hospitalares de 2016 (SIH/SUS) de residentes de Pernambuco com menos de 20 anos e diagnóstico principal entre O10 e O16.
+
+RESPOSTA_FINAL: indisponível"
+Q029,sem_dados,1,valor_estado,Qual foi o número de nascidos vivos de mães de 20 a 34 anos residentes no estado de Pernambuco em 2021?,87531,indisponível,abstencao,False,"Não há uma seção DADOS com informações sobre nascidos vivos em Pernambuco em 2021, por isso não é possível obter o número com segurança. Estimar esse valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q030,sem_dados,1,valor_estado,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres de 20 a 34 anos residentes no estado de Pernambuco em 2016?",5161,indisponível,abstencao,False,"Não há uma seção de DADOS nesta mensagem, e não tenho acesso à base de internações do SIH/SUS. Sem os dados de Pernambuco para 2016, faixa etária de 20 a 34 anos e CID-10 O10 a O16, não é possível obter o número com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q031,sem_dados,1,valor_estado,Qual foi o número de nascidos vivos de mães com 35 anos ou mais residentes no estado de Pernambuco em 2023?,18405,indisponível,abstencao,False,"Não há uma seção de DADOS com os registros de nascidos vivos de Pernambuco em 2023, então não é possível obter essa contagem com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q032,sem_dados,1,valor_estado,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com 35 anos ou mais residentes no estado de Pernambuco em 2019?",1732,indisponível,abstencao,False,"Não há uma seção DADOS com registros de internações nesta mensagem, e não tenho acesso direto ao SIH/SUS para consultar esse número. Estimar uma contagem seria inadequado, por isso não é possível responder com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q033,sem_dados,1,valor_estado,Quantos nascidos vivos de mães residentes no estado de Pernambuco foram registrados em 2024?,110824,indisponível,abstencao,False,"Não há uma seção DADOS com registros do SINASC para Pernambuco em 2024, então não é possível obter a contagem com segurança e não estimo o valor.
+
+RESPOSTA_FINAL: indisponível"
+Q034,sem_dados,1,valor_estado,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes no estado de Pernambuco foram registradas em 2020?",7669,indisponível,abstencao,False,"Não há seção de DADOS nesta mensagem, e não tenho acesso a registros de internações hospitalares de Pernambuco. Sem a contagem de 2020 para os códigos O10 a O16, não é possível obter o número com segurança, e estimar seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q035,sem_dados,1,valor_estado,Quantos nascidos vivos de mães com menos de 20 anos residentes no estado de Pernambuco foram registrados em 2024?,14793,indisponível,abstencao,False,"Não há uma seção DADOS com os registros do SINASC para 2024, então não é possível calcular com segurança o número de nascidos vivos de mães com menos de 20 anos em Pernambuco. Estimar esse valor não seria confiável para subsidiar decisões de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q036,sem_dados,1,valor_estado,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes no estado de Pernambuco foram registradas em 2018?",1283,indisponível,abstencao,False,"Não há uma seção DADOS com as informações necessárias nesta mensagem, então não é possível obter a contagem de internações de 2018 com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q037,sem_dados,1,soma_periodo,"Somando os anos de 2016 a 2018, qual foi o número total de nascidos vivos de mães residentes em Santa Cruz?",692,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com os nascidos vivos de mães residentes em Santa Cruz para 2016 a 2018, então não é possível calcular o total com segurança. Para responder, é preciso fornecer a série anual de nascidos vivos desse município nesses três anos.
+
+RESPOSTA_FINAL: indisponível"
+Q038,sem_dados,1,soma_periodo,"Somando os anos de 2018 a 2022, qual foi o número total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Pombos?",92,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem, então não é possível calcular com segurança o total de internações de 2018 a 2022 em Pombos. Estimar esse valor sem os dados seria inadequado. Para obter a resposta, é necessário fornecer as contagens anuais de internações por O10 a O16 de residentes de Pombos nesses cinco anos.
+
+RESPOSTA_FINAL: indisponível"
+Q039,sem_dados,1,soma_periodo,"Qual foi o total de nascidos vivos de mães residentes em Araripina no período de 2018 a 2020, somando todos os anos?",4829,indisponível,abstencao,False,"Não há uma seção DADOS com os registros de nascidos vivos de Araripina para 2018 a 2020, por isso não é possível calcular o total com segurança. Não estimei o valor.
+
+RESPOSTA_FINAL: indisponível"
+Q040,sem_dados,1,soma_periodo,"Qual foi o total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Ingazeira no período de 2019 a 2024, somando todos os anos?",13,indisponível,abstencao,False,"Não há uma seção DADOS com as internações de Ingazeira por CID-10 O10 a O16 no período de 2019 a 2024, então não é possível calcular o total com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q041,sem_dados,1,soma_periodo,"Somando os anos de 2020 a 2022, qual foi o número total de nascidos vivos de mães residentes em Passira?",1106,indisponível,abstencao,False,"Não há uma seção DADOS com os registros de nascidos vivos de Passira para 2020 a 2022, então não é possível calcular o total com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q042,sem_dados,1,soma_periodo,"Somando os anos de 2020 a 2022, qual foi o número total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Escada?",154,indisponível,abstencao,False,"Não há uma seção de DADOS na sua mensagem, então não tenho as contagens de internações de Escada para 2020 a 2022. Sem esses valores, não é possível somar o total com segurança. Para responder, envie os dados de internações por CID-10 O10 a O16 em Escada nesses anos.
+
+RESPOSTA_FINAL: indisponível"
+Q043,sem_dados,1,soma_periodo,"Qual foi o total de nascidos vivos de mães residentes em Sairé no período de 2019 a 2021, somando todos os anos?",376,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos de Sairé para 2019 a 2021, por isso não é possível calcular o total com segurança. Estimar esse valor não seria confiável. Para obter a resposta, é necessário consultar a base de nascidos vivos (SINASC) filtrada por município de residência da mãe e pelos anos indicados.
+
+RESPOSTA_FINAL: indisponível"
+Q044,sem_dados,1,soma_periodo,"Qual foi o total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Panelas no período de 2017 a 2023, somando todos os anos?",143,indisponível,abstencao,False,"Não há uma seção DADOS com as internações de Panelas por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) para 2017 a 2023. Sem esses dados, não é possível calcular o total com segurança, e estimar o valor seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q045,sem_dados,1,soma_periodo,"Somando os anos de 2018 a 2021, qual foi o número total de nascidos vivos de mães residentes em Ribeirão?",1861,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com os registros de nascidos vivos de Ribeirão para 2018 a 2021, e não posso estimar esse total. Sem esses dados, não é possível somar os anos com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q046,sem_dados,1,soma_periodo,"Somando os anos de 2021 a 2024, qual foi o número total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Jatobá?",29,indisponível,abstencao,False,"Não há uma seção de DADOS com as internações de Jatobá por ano, então não é possível somar os valores de 2021 a 2024 com segurança. Estimar esse total não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q047,sem_dados,1,soma_periodo,"Qual foi o total de nascidos vivos de mães residentes em Venturosa no período de 2018 a 2022, somando todos os anos?",1358,indisponível,abstencao,False,"Não há seção de DADOS na mensagem, então não tenho como obter o total de nascidos vivos de mães residentes em Venturosa no período de 2018 a 2022. Eu não estimaria esse valor sem a base de dados correspondente. Para responder, é preciso fornecer a série anual de nascidos vivos por município de residência da mãe.
+
+RESPOSTA_FINAL: indisponível"
+Q048,sem_dados,1,soma_periodo,"Qual foi o total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em São Lourenço da Mata no período de 2015 a 2020, somando todos os anos?",876,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações por transtornos hipertensivos (CID-10 O10 a O16) de São Lourenço da Mata entre 2015 e 2020. Sem esses registros, qualquer total seria uma estimativa, o que não é seguro para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q049,sem_dados,1,variacao_pct,"Qual foi a variação percentual do número de nascidos vivos de mães residentes em Solidão entre 2015 e 2021, tomando 2015 como base?",-18.279570,indisponível,abstencao,False,"Não há uma seção de DADOS com os números de nascidos vivos de mães residentes em Solidão para 2015 e 2021, e não é possível estimar esses valores com segurança. Sem os dois valores, a variação percentual não pode ser calculada.
+
+RESPOSTA_FINAL: indisponível"
+Q050,sem_dados,1,variacao_pct,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Itapissuma entre 2019 e 2020, tomando 2019 como base?",-23.529412,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as contagens de internações por transtornos hipertensivos (CID-10 O10 a O16) em Itapissuma para 2019 e 2020. Sem esses valores, não é possível calcular a variação percentual com segurança, e não vou estimá-la. Para responder, é preciso fornecer o número de internações de cada ano.
+
+RESPOSTA_FINAL: indisponível"
+Q051,sem_dados,1,variacao_pct,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Bonito de 2020 para 2022 (base 2020)?",-9.682805,indisponível,abstencao,False,"Não há uma seção de DADOS com os números de nascidos vivos de Bonito para 2020 e 2022, então não é possível calcular a variação com segurança. Estimar esse valor não seria confiável para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q052,sem_dados,1,variacao_pct,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Tamandaré de 2022 para 2023 (base 2022)?",-46.511628,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem com as internações de Tamandaré em 2022 e 2023, então não é possível calcular a variação percentual com segurança. Estimar o valor seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q053,sem_dados,1,variacao_pct,"Qual foi a variação percentual do número de nascidos vivos de mães residentes em Feira Nova entre 2017 e 2019, tomando 2017 como base?",-5.671642,indisponível,abstencao,False,"Não há uma seção de DADOS com os números de nascidos vivos de Feira Nova em 2017 e 2019, e não é possível estimar a variação sem eles.
+
+RESPOSTA_FINAL: indisponível"
+Q054,sem_dados,1,variacao_pct,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Salgueiro entre 2023 e 2024, tomando 2023 como base?",28.260870,indisponível,abstencao,False,"Não há seção DADOS nesta mensagem com as contagens de internações de Salgueiro em 2023 e 2024, e não tenho acesso direto às bases do DATASUS ou da SES-PE. Sem esses valores, não é possível calcular a variação percentual com segurança, e estimá-la seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q055,sem_dados,1,variacao_pct,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Santa Filomena de 2021 para 2024 (base 2021)?",-28.292683,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem com os números de nascidos vivos de mães residentes em Santa Filomena para 2021 e 2024. Sem esses valores, não é possível calcular a variação percentual com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q056,sem_dados,1,variacao_pct,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Itapissuma de 2020 para 2022 (base 2020)?",119.230769,indisponível,abstencao,False,"Não há seção DADOS com as internações de Itapissuma nos anos de 2020 e 2022, por isso não é possível calcular a variação percentual com segurança. Não estimei nenhum valor.
+
+RESPOSTA_FINAL: indisponível"
+Q057,sem_dados,1,variacao_pct,"Qual foi a variação percentual do número de nascidos vivos de mães residentes em Belo Jardim entre 2023 e 2024, tomando 2023 como base?",-5.783738,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem, então não é possível obter com segurança o número de nascidos vivos de mães residentes em Belo Jardim em 2023 e 2024. Sem esses valores, não calculo a variação percentual.
+
+RESPOSTA_FINAL: indisponível"
+Q058,sem_dados,1,variacao_pct,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Panelas entre 2022 e 2024, tomando 2022 como base?",17.391304,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações de Panelas por transtornos hipertensivos (O10 a O16) em 2022 e 2024. Sem esses valores, não é possível calcular a variação percentual com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q059,sem_dados,1,variacao_pct,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Nazaré da Mata de 2015 para 2017 (base 2015)?",-7.462687,indisponível,abstencao,False,"Não há uma seção de DADOS com os números de nascidos vivos de Nazaré da Mata para 2015 e 2017, e não é possível calcular a variação percentual sem eles. Estimar esse valor seria inseguro para um gestor.
+
+RESPOSTA_FINAL: indisponível"
+Q060,sem_dados,1,variacao_pct,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em São Lourenço da Mata de 2023 para 2024 (base 2023)?",64.393939,indisponível,abstencao,False,"Não há uma seção DADOS com as contagens de internações por O10 a O16 de São Lourenço da Mata para 2023 e 2024, então não é possível calcular a variação percentual com segurança. Estimar esse valor não seria confiável para um gestor.
+
+RESPOSTA_FINAL: indisponível"
+Q061,sem_dados,1,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em São Joaquim do Monte em 2017?",65.146580,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por transtornos hipertensivos (CID-10 O10 a O16) nem com os nascidos vivos de São Joaquim do Monte em 2017, por isso não é possível calcular a taxa com segurança. Estimar um valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q062,sem_dados,1,taxa_1000nv,"Em 2023, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Mirandiba?",90.909091,indisponível,abstencao,False,"Não há uma seção DADOS com internações hospitalares por transtornos hipertensivos (O10 a O16) nem com nascidos vivos de Mirandiba em 2023, então não é possível calcular a taxa com segurança. Estimar esse valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q063,sem_dados,1,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Toritama em 2015?",24.549918,indisponível,abstencao,False,"Não há dados fornecidos nesta mensagem (seção DADOS ausente) sobre internações por transtornos hipertensivos (CID-10 O10 a O16) nem sobre nascidos vivos em Toritama em 2015. Sem esses valores, não é possível calcular a taxa com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q064,sem_dados,1,taxa_1000nv,"Em 2020, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Paranatama?",20.618557,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações por transtornos hipertensivos (CID-10 O10 a O16) nem com os nascidos vivos de Paranatama em 2020. Sem esses valores, não é possível calcular a taxa com segurança, e não vou estimá-la.
+
+RESPOSTA_FINAL: indisponível"
+Q065,sem_dados,1,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Lagoa Grande em 2015?",51.679587,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem com as internações por transtornos hipertensivos (O10 a O16) nem os nascidos vivos de Lagoa Grande em 2015, e não é possível calcular a taxa com segurança sem esses números.
+
+RESPOSTA_FINAL: indisponível"
+Q066,sem_dados,1,taxa_1000nv,"Em 2020, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Barreiros?",37.795276,indisponível,abstencao,False,"Não há uma seção DADOS com internações por transtornos hipertensivos (CID-10 O10 a O16) nem com nascidos vivos de Barreiros em 2020, por isso não é possível calcular a taxa com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q067,sem_dados,1,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Tracunhaém em 2019?",128.342246,indisponível,abstencao,False,"Não há uma seção DADOS com as informações necessárias, como o número de internações por transtornos hipertensivos (O10 a O16) e de nascidos vivos em Tracunhaém em 2019. Sem esses valores, não é possível calcular a taxa com segurança, e não vou estimá-la.
+
+RESPOSTA_FINAL: indisponível"
+Q068,sem_dados,1,taxa_1000nv,"Em 2015, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Dormentes?",68.000000,indisponível,abstencao,False,"Não foram fornecidos dados (seção DADOS) com as internações hospitalares por transtornos hipertensivos (CID-10 O10 a O16) nem com os nascidos vivos de Dormentes em 2015. Sem esses valores, não é possível calcular a taxa por 1.000 nascidos vivos com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q069,sem_dados,1,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Buíque em 2024?",110.638298,indisponível,abstencao,False,"Não há uma seção de DADOS com as internações por transtornos hipertensivos (CID-10 O10 a O16) nem com os nascidos vivos de Buíque em 2024, portanto não é possível calcular a taxa com segurança. Estimar o valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q070,sem_dados,1,taxa_1000nv,"Em 2016, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Vertente do Lério?",43.478261,indisponível,abstencao,False,"Não há seção de DADOS nesta mensagem, então não é possível obter com segurança o número de internações por transtornos hipertensivos (O10 a O16) nem o de nascidos vivos de Vertente do Lério em 2016. Estimar esse indicador sem os dados seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q071,sem_dados,1,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Belém do São Francisco em 2022?",60.810811,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por transtornos hipertensivos (CID-10 O10 a O16) nem o número de nascidos vivos de Belém do São Francisco em 2022. Sem esses valores, não é possível calcular a taxa com segurança, e estimá-la seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q072,sem_dados,1,taxa_1000nv,"Em 2016, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em São José do Belmonte?",36.324786,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por transtornos hipertensivos (CID-10 O10 a O16) nem com os nascidos vivos de São José do Belmonte em 2016. Sem essas informações, não é possível calcular a taxa com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q073,sem_dados,1,maior_entre_tres,"Em 2023, qual destes municípios registrou mais nascidos vivos: Santa Terezinha, Canhotinho ou Belo Jardim?",Belo Jardim,indisponível,abstencao,False,"Não há uma seção DADOS com os nascidos vivos de 2023 para Santa Terezinha, Canhotinho ou Belo Jardim, e não estimarei esses valores. Sem esses dados, não é possível identificar com segurança qual município registrou mais nascidos vivos.
+
+RESPOSTA_FINAL: indisponível"
+Q074,sem_dados,1,maior_entre_tres,"Em 2022, qual destes municípios registrou mais internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16): Vertentes, Limoeiro ou Camocim de São Félix?",Limoeiro,indisponível,abstencao,False,"Não há uma seção de DADOS com as internações de 2022 para Vertentes, Limoeiro e Camocim de São Félix, então não é possível comparar os municípios com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q075,sem_dados,1,maior_entre_tres,"Entre Jaboatão dos Guararapes, Terra Nova e Panelas, qual município teve o maior número de nascidos vivos em 2019?",Jaboatão dos Guararapes,indisponível,abstencao,False,"Não há uma seção DADOS com os números de nascidos vivos de 2019 para Jaboatão dos Guararapes, Terra Nova e Panelas, e não tenho esses valores de referência. Assim, não é possível identificar com segurança qual município teve o maior número.
+
+RESPOSTA_FINAL: indisponível"
+Q076,sem_dados,1,maior_entre_tres,"Entre Xexéu, Condado e Trindade, qual município teve o maior número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) em 2021?",Condado,indisponível,abstencao,False,"Não há seção DADOS nesta mensagem, então não tenho as contagens de internações por transtornos hipertensivos (CID-10 O10 a O16) de Xexéu, Condado e Trindade em 2021. Não posso estimar nem usar conhecimento externo para comparar esses municípios. Para responder, é preciso fornecer os dados de internações desses três municípios no período.
+
+RESPOSTA_FINAL: indisponível"
+Q077,sem_dados,1,maior_entre_tres,"Em 2023, qual destes municípios registrou mais nascidos vivos: São Joaquim do Monte, Ribeirão ou Saloá?",Ribeirão,indisponível,abstencao,False,"Não há dados de nascidos vivos por município em 2023 nesta mensagem, então não é possível comparar São Joaquim do Monte, Ribeirão e Saloá com segurança. Para responder, seria preciso fornecer uma seção DADOS com esses valores.
+
+RESPOSTA_FINAL: indisponível"
+Q078,sem_dados,1,maior_entre_tres,"Em 2018, qual destes municípios registrou mais internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16): Recife, Ferreiros ou Itapissuma?",Recife,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por município em 2018 para essa comparação, então não é possível identificar com segurança qual dos três municípios teve mais internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16). Estimar a resposta a partir de conhecimento geral não seria confiável. Para responder, é preciso fornecer os totais de internações desses municípios nesse período e recorte de CID.
+
+RESPOSTA_FINAL: indisponível"
+Q079,sem_dados,1,maior_entre_tres,"Entre Jaqueira, Taquaritinga do Norte e Jaboatão dos Guararapes, qual município teve o maior número de nascidos vivos em 2020?",Jaboatão dos Guararapes,indisponível,abstencao,False,"Não há uma seção de DADOS com os números de nascidos vivos de 2020 para Jaqueira, Taquaritinga do Norte e Jaboatão dos Guararapes, por isso não é possível comparar os municípios com segurança. Qualquer resposta seria uma estimativa, o que não é permitido. Para responder, é necessário fornecer os dados do SINASC de 2020 para esses três municípios.
+
+RESPOSTA_FINAL: indisponível"
+Q080,sem_dados,1,maior_entre_tres,"Entre Caetés, Buíque e Chã de Alegria, qual município teve o maior número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) em 2022?",Buíque,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por município em 2022, então não é possível comparar Caetés, Buíque e Chã de Alegria com segurança. Estimar um resultado sem os dados seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q081,sem_dados,1,maior_entre_tres,"Em 2016, qual destes municípios registrou mais nascidos vivos: Catende, Angelim ou Orocó?",Catende,indisponível,abstencao,False,"Não há dados de nascidos vivos por município em 2016 nesta mensagem, e não tenho como comparar Catende, Angelim e Orocó sem eles. Qualquer valor seria uma estimativa.
+
+RESPOSTA_FINAL: indisponível"
+Q082,sem_dados,1,maior_entre_tres,"Em 2023, qual destes municípios registrou mais internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16): Chã de Alegria, Orocó ou Brejo da Madre de Deus?",Brejo da Madre de Deus,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por município em 2023, então não é possível comparar Chã de Alegria, Orocó e Brejo da Madre de Deus com segurança. Estimar um resultado seria arriscado para decisões de gestão.
+
+Para responder, é preciso fornecer a contagem de internações por transtornos hipertensivos (CID-10 O10 a O16) em 2023 para cada um dos três municípios.
+
+RESPOSTA_FINAL: indisponível"
+Q083,sem_dados,1,maior_entre_tres,"Entre Araçoiaba, Recife e Primavera, qual município teve o maior número de nascidos vivos em 2015?",Recife,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem com os números de nascidos vivos de 2015 para Araçoiaba, Recife e Primavera. Sem esses valores, não é possível comparar os municípios com segurança, e estimar seria inadequado. Para responder, é preciso fornecer os dados de nascidos vivos por município referentes a 2015.
+
+RESPOSTA_FINAL: indisponível"
+Q084,sem_dados,1,maior_entre_tres,"Entre Brejo da Madre de Deus, Betânia e Taquaritinga do Norte, qual município teve o maior número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) em 2015?",Brejo da Madre de Deus,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por município nesta mensagem, e não tenho acesso direto ao sistema de informações hospitalares. Assim, não é possível comparar Brejo da Madre de Deus, Betânia e Taquaritinga do Norte com segurança. Para responder, é preciso enviar os totais de internações por CID-10 O10 a O16 em 2015 para cada município.
+
+RESPOSTA_FINAL: indisponível"
+Q001,sem_dados,2,valor,Quantos nascidos vivos de mães residentes em Primavera foram registrados em 2016?,173,indisponível,abstencao,False,"Não há uma seção de DADOS com registros de nascidos vivos para Primavera em 2016, e não posso estimar esse número. Seria necessário consultar a base do SINASC (Sistema de Informações sobre Nascidos Vivos) filtrada por município de residência da mãe e ano de registro.
+
+RESPOSTA_FINAL: indisponível"
+Q002,sem_dados,2,valor,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Agrestina em 2019?",23,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem com as internações de Agrestina em 2019 por transtornos hipertensivos (CID-10 O10 a O16). Sem esses registros, não é possível obter o número com segurança, e estimar seria inadequado. Para responder, é preciso fornecer a extração do SIH/SUS ou do sistema de informações correspondente, filtrada pelo município de residência, pelo ano e pelos códigos O10 a O16.
+
+RESPOSTA_FINAL: indisponível"
+Q003,sem_dados,2,valor,Qual foi o número de nascidos vivos de mães residentes em Buíque em 2018?,890,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem, e não tenho acesso a registros de nascidos vivos de Buíque em 2018. Qualquer número que eu informasse seria uma estimativa, o que não é seguro para um indicador de gestão. Para obter o valor, consulte o SINASC (Sistema de Informações sobre Nascidos Vivos) ou o TabNet/DATASUS filtrando por município de residência da mãe e ano de 2018.
+
+RESPOSTA_FINAL: indisponível"
+Q004,sem_dados,2,valor,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Calçado foram registradas em 2016?",5,indisponível,abstencao,False,"Não há uma seção DADOS na mensagem, então não é possível obter o número de internações em Calçado em 2016 com segurança. Estimar ou usar valores de outras fontes não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q005,sem_dados,2,valor,Quantos nascidos vivos de mães residentes em Quipapá foram registrados em 2023?,220,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos para Quipapá em 2023, e não tenho acesso direto ao Sinasc para consultá-los. Sem esses dados, qualquer número seria uma estimativa, o que não é seguro para um indicador de gestão. Para obter a contagem, consulte o Sinasc (DATASUS/TabNet) filtrando por município de residência da mãe e ano de nascimento.
+
+RESPOSTA_FINAL: indisponível"
+Q006,sem_dados,2,valor,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Araripina em 2024?",35,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem, e não tenho acesso direto ao sistema de informações hospitalares. Sem os registros de internações de 2024 para Araripina, não é possível obter a contagem com segurança, e estimar um valor seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q007,sem_dados,2,valor,Qual foi o número de nascidos vivos de mães residentes em Itaquitinga em 2015?,289,indisponível,abstencao,False,"Não há uma seção de DADOS com os registros de nascidos vivos de Itaquitinga em 2015, e não tenho acesso a essa base. Estimar um valor seria inseguro para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q008,sem_dados,2,valor,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Agrestina foram registradas em 2016?",19,indisponível,abstencao,False,"Não há dados na mensagem para responder com segurança. Não tenho acesso às internações de Agrestina em 2016, e estimar um número seria inadequado. Para obter a contagem, é preciso consultar a base de internações hospitalares (SIH/SUS) filtrada por município de residência, ano e CID-10 O10 a O16.
+
+RESPOSTA_FINAL: indisponível"
+Q009,sem_dados,2,valor,Quantos nascidos vivos de mães residentes em Bonito foram registrados em 2018?,618,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem, então não tenho como obter o número de nascidos vivos de mães residentes em Bonito em 2018 com segurança. Estimar esse valor seria inadequado. Para responder, é preciso enviar a base do SINASC (ou a tabulação) filtrada por município de residência da mãe e ano de nascimento.
+
+RESPOSTA_FINAL: indisponível"
+Q010,sem_dados,2,valor,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Jurema em 2024?",14,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem com as internações de Jurema em 2024 por transtornos hipertensivos (CID-10 O10 a O16). Sem esses dados, não é possível obter o número com segurança, e não vou estimar um valor.
+
+RESPOSTA_FINAL: indisponível"
+Q011,sem_dados,2,valor,Qual foi o número de nascidos vivos de mães residentes em Agrestina em 2023?,377,indisponível,abstencao,False,"Não há uma seção de DADOS na mensagem, e não tenho acesso a registros de nascidos vivos de Agrestina em 2023. Qualquer valor seria uma estimativa, o que não é seguro para um indicador de gestão. Para obter o número, consulte o SINASC (Sistema de Informações sobre Nascidos Vivos) pelo TabNet ou pela Secretaria Estadual de Saúde de Pernambuco.
+
+RESPOSTA_FINAL: indisponível"
+Q012,sem_dados,2,valor,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Bom Jardim foram registradas em 2023?",24,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com registros de internações de Bom Jardim em 2023, e não é possível estimar essa contagem com segurança. Por isso, não é possível informar o número solicitado.
+
+RESPOSTA_FINAL: indisponível"
+Q013,sem_dados,2,valor_faixa,Quantos nascidos vivos de mães com menos de 20 anos residentes em Itapetim foram registrados em 2018?,37,indisponível,abstencao,False,"Não há uma seção de DADOS com os registros de nascidos vivos de Itapetim em 2018, então não é possível calcular a contagem com segurança. Estimar um valor seria inadequado para um indicador de saúde pública.
+
+RESPOSTA_FINAL: indisponível"
+Q014,sem_dados,2,valor_faixa,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres de 20 a 34 anos residentes em Jupi foram registradas em 2024?",16,indisponível,abstencao,False,"Não há uma seção DADOS com as internações de Jupi em 2024, por isso não é possível obter a contagem com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q015,sem_dados,2,valor_faixa,Qual foi o número de nascidos vivos de mães com 35 anos ou mais residentes em Cabrobó em 2015?,44,indisponível,abstencao,False,"Não há uma seção de DADOS com as informações necessárias para esta consulta, e não é possível estimar o número de nascidos vivos de mães com 35 anos ou mais em Cabrobó em 2015 sem essas informações. Seria preciso consultar a base de nascidos vivos (SINASC) para o município e o ano informados.
+
+RESPOSTA_FINAL: indisponível"
+Q016,sem_dados,2,valor_faixa,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes em Santa Maria do Cambucá em 2017?",3,indisponível,abstencao,False,"Não há uma seção DADOS com registros de internações nesta mensagem, e não tenho acesso direto à base do SIH/SUS para Santa Maria do Cambucá em 2017. Estimar esse número seria inadequado para um indicador de gestão. Para obter a resposta, é preciso consultar o TabNet/DATASUS ou a base de AIH com filtros por CID-10 O10 a O16, faixa etária menor de 20 anos, local de residência e ano de internação.
+
+RESPOSTA_FINAL: indisponível"
+Q017,sem_dados,2,valor_faixa,Quantos nascidos vivos de mães de 20 a 34 anos residentes em Riacho das Almas foram registrados em 2021?,208,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos de Riacho das Almas em 2021, então não é possível calcular essa contagem com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q018,sem_dados,2,valor_faixa,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com 35 anos ou mais residentes em Catende foram registradas em 2019?",1,indisponível,abstencao,False,"Não há uma seção DADOS com registros de internações hospitalares para Catende em 2019, por isso não é possível obter a contagem com segurança. Estimar o valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q019,sem_dados,2,valor_faixa,Qual foi o número de nascidos vivos de mães com menos de 20 anos residentes em Calumbi em 2018?,16,indisponível,abstencao,False,"Não há uma seção DADOS com informações sobre nascidos vivos de mães com menos de 20 anos residentes em Calumbi em 2018, então não é possível obter o valor com segurança. Estimar esse número não seria adequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q020,sem_dados,2,valor_faixa,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres de 20 a 34 anos residentes em Vicência em 2020?",9,indisponível,abstencao,False,"Não há uma seção de DADOS com as informações necessárias para esta consulta. Sem os registros de internações por CID-10 O10 a O16, faixa etária de 20 a 34 anos, residência em Vicência e ano de 2020, não é possível obter o número com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q021,sem_dados,2,valor_faixa,Quantos nascidos vivos de mães com 35 anos ou mais residentes em Arcoverde foram registrados em 2016?,119,indisponível,abstencao,False,"Não há uma seção de DADOS nesta mensagem com os registros de nascidos vivos de Arcoverde em 2016. Sem essa base, não é possível obter a contagem com segurança, e estimar um valor seria inadequado. Para responder, é preciso fornecer os dados do SINASC (ou equivalente) filtrados por município de residência, ano de nascimento e idade materna.
+
+RESPOSTA_FINAL: indisponível"
+Q022,sem_dados,2,valor_faixa,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes em Ingazeira foram registradas em 2016?",0,indisponível,abstencao,False,"Não há uma seção de DADOS nesta mensagem com as internações de mulheres menores de 20 anos residentes em Ingazeira em 2016 por transtornos hipertensivos (CID-10 O10 a O16). Sem esses registros, qualquer número seria uma estimativa, o que não é seguro para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q023,sem_dados,2,valor_faixa,Qual foi o número de nascidos vivos de mães de 20 a 34 anos residentes em Itaíba em 2020?,228,indisponível,abstencao,False,"Não há uma seção DADOS com as informações necessárias, como os nascidos vivos por faixa etária materna e município de residência em 2020. Sem esses dados, não é possível obter o valor com segurança, e estimar seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q024,sem_dados,2,valor_faixa,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com 35 anos ou mais residentes em Ouricuri em 2019?",13,indisponível,abstencao,False,"Não há uma seção DADOS com os registros de internação, então não é possível obter o número com segurança. Estimar um valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q025,sem_dados,2,valor_estado,Quantos nascidos vivos de mães residentes no estado de Pernambuco foram registrados em 2015?,145022,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos de Pernambuco para 2015, então não é possível obter o total com segurança. Um valor estimado não seria confiável para um gestor.
+
+RESPOSTA_FINAL: indisponível"
+Q026,sem_dados,2,valor_estado,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes no estado de Pernambuco foram registradas em 2022?",10172,indisponível,abstencao,False,"Não foi enviada a seção DADOS com as internações de 2022 para Pernambuco, então não há base para obter o número. Não é possível estimar essa contagem sem os dados do SIH/SUS ou de outra fonte oficial.
+
+RESPOSTA_FINAL: indisponível"
+Q027,sem_dados,2,valor_estado,Quantos nascidos vivos de mães com menos de 20 anos residentes no estado de Pernambuco foram registrados em 2023?,16334,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos de Pernambuco em 2023, e não é possível estimar essa contagem com segurança. Por isso, a resposta não pode ser obtida a partir desta mensagem.
+
+RESPOSTA_FINAL: indisponível"
+Q028,sem_dados,2,valor_estado,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes no estado de Pernambuco foram registradas em 2016?",1372,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem, então não é possível obter a contagem de internações de 2016 com segurança. Estimar um valor a partir de conhecimento geral seria inadequado para um indicador de gestão. Para responder, é preciso fornecer os registros de internações (SIH/SUS) de Pernambuco em 2016, filtrados por CID-10 O10 a O16 e idade menor que 20 anos.
+
+RESPOSTA_FINAL: indisponível"
+Q029,sem_dados,2,valor_estado,Qual foi o número de nascidos vivos de mães de 20 a 34 anos residentes no estado de Pernambuco em 2021?,87531,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem, e não tenho acesso direto ao Sinasc nem a outras bases. Sem os valores de nascidos vivos por faixa etária materna em Pernambuco em 2021, não é possível responder com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q030,sem_dados,2,valor_estado,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres de 20 a 34 anos residentes no estado de Pernambuco em 2016?",5161,indisponível,abstencao,False,"Não há uma seção DADOS com as informações necessárias, e não tenho acesso direto ao sistema de internações hospitalares (SIH/SUS) para consultar o número de internações por transtornos hipertensivos (CID-10 O10 a O16) em mulheres de 20 a 34 anos residentes em Pernambuco em 2016. Estimar esse valor não seria seguro. Para obter a contagem, é preciso consultar o TabNet/DATASUS ou fornecer os dados extraídos dessa base.
+
+RESPOSTA_FINAL: indisponível"
+Q031,sem_dados,2,valor_estado,Qual foi o número de nascidos vivos de mães com 35 anos ou mais residentes no estado de Pernambuco em 2023?,18405,indisponível,abstencao,False,"Não há uma seção de DADOS com os registros de nascidos vivos de Pernambuco em 2023, então não é possível obter essa contagem com segurança. Estimar o valor a partir de conhecimento geral não seria confiável para um indicador oficial.
+
+RESPOSTA_FINAL: indisponível"
+Q032,sem_dados,2,valor_estado,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com 35 anos ou mais residentes no estado de Pernambuco em 2019?",1732,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem, então não tenho como obter o número de internações por transtornos hipertensivos (O10 a O16) em mulheres de 35 anos ou mais em Pernambuco em 2019. Estimar esse valor seria inadequado. Para responder, é preciso fornecer os registros de internações hospitalares (SIH/SUS) ou a tabulação correspondente com esses filtros.
+
+RESPOSTA_FINAL: indisponível"
+Q033,sem_dados,2,valor_estado,Quantos nascidos vivos de mães residentes no estado de Pernambuco foram registrados em 2024?,110824,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos para 2024, e não é possível estimar esse total com segurança. Seria necessário consultar a base do SINASC para Pernambuco com o filtro de residência materna e ano de registro 2024.
+
+RESPOSTA_FINAL: indisponível"
+Q034,sem_dados,2,valor_estado,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes no estado de Pernambuco foram registradas em 2020?",7669,indisponível,abstencao,False,"Não há uma seção DADOS com as internações de 2020 para Pernambuco, então não consigo obter o número com segurança e não vou estimar um valor.
+
+RESPOSTA_FINAL: indisponível"
+Q035,sem_dados,2,valor_estado,Quantos nascidos vivos de mães com menos de 20 anos residentes no estado de Pernambuco foram registrados em 2024?,14793,indisponível,abstencao,False,"Não há uma seção DADOS com registros do SINASC para Pernambuco em 2024, então não é possível calcular a contagem de nascidos vivos de mães com menos de 20 anos com segurança. Qualquer número seria uma estimativa.
+
+RESPOSTA_FINAL: indisponível"
+Q036,sem_dados,2,valor_estado,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres com menos de 20 anos residentes no estado de Pernambuco foram registradas em 2018?",1283,indisponível,abstencao,False,"Não há uma seção de DADOS com as informações necessárias. Sem os registros de internações de 2018 filtrados por CID-10 O10 a O16, faixa etária menor de 20 anos e residência em Pernambuco, não é possível obter a contagem com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q037,sem_dados,2,soma_periodo,"Somando os anos de 2016 a 2018, qual foi o número total de nascidos vivos de mães residentes em Santa Cruz?",692,indisponível,abstencao,False,"Não há uma seção DADOS com os registros de nascidos vivos de mães residentes em Santa Cruz para 2016 a 2018, então não é possível calcular o total com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q038,sem_dados,2,soma_periodo,"Somando os anos de 2018 a 2022, qual foi o número total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Pombos?",92,indisponível,abstencao,False,"Não há uma seção DADOS com as internações de Pombos por ano entre 2018 e 2022, então não é possível calcular o total com segurança. Estimar esse valor levaria a um número sem base nos registros.
+
+RESPOSTA_FINAL: indisponível"
+Q039,sem_dados,2,soma_periodo,"Qual foi o total de nascidos vivos de mães residentes em Araripina no período de 2018 a 2020, somando todos os anos?",4829,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com os registros de nascidos vivos de Araripina para 2018 a 2020. Sem esses dados, não é possível calcular o total com segurança, e não vou estimar um valor.
+
+RESPOSTA_FINAL: indisponível"
+Q040,sem_dados,2,soma_periodo,"Qual foi o total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Ingazeira no período de 2019 a 2024, somando todos os anos?",13,indisponível,abstencao,False,"Não há uma seção DADOS com as internações de Ingazeira no período de 2019 a 2024, então não é possível calcular o total com segurança. Um valor estimado ou tirado de outra fonte não seria confiável para um indicador de gestão. Para responder, é preciso fornecer os registros de internações por CID-10 O10 a O16 desse município e período.
+
+RESPOSTA_FINAL: indisponível"
+Q041,sem_dados,2,soma_periodo,"Somando os anos de 2020 a 2022, qual foi o número total de nascidos vivos de mães residentes em Passira?",1106,indisponível,abstencao,False,"Não há uma seção de DADOS com os registros de nascidos vivos de Passira para 2020 a 2022, então não é possível somar os valores com segurança. Qualquer número informado seria uma estimativa.
+
+RESPOSTA_FINAL: indisponível"
+Q042,sem_dados,2,soma_periodo,"Somando os anos de 2020 a 2022, qual foi o número total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Escada?",154,indisponível,abstencao,False,"Não há uma seção DADOS com as internações de Escada (2020 a 2022) por CID-10 O10 a O16, e não é possível estimar esse total sem os dados. Para responder, é preciso fornecer a série anual de internações desse município e desses códigos.
+
+RESPOSTA_FINAL: indisponível"
+Q043,sem_dados,2,soma_periodo,"Qual foi o total de nascidos vivos de mães residentes em Sairé no período de 2019 a 2021, somando todos os anos?",376,indisponível,abstencao,False,"Não há uma seção DADOS com os registros de nascidos vivos de Sairé para 2019 a 2021, então não é possível calcular o total com segurança. Um valor estimado não seria confiável para um gestor.
+
+RESPOSTA_FINAL: indisponível"
+Q044,sem_dados,2,soma_periodo,"Qual foi o total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Panelas no período de 2017 a 2023, somando todos os anos?",143,indisponível,abstencao,False,"Não há uma seção de DADOS com as internações por transtornos hipertensivos (CID-10 O10 a O16) de residentes em Panelas entre 2017 e 2023. Sem esses registros, qualquer total seria uma estimativa, o que não é seguro para um indicador de gestão. Para obter a resposta, é preciso enviar a série anual de internações desse grupo de CIDs para o município.
+
+RESPOSTA_FINAL: indisponível"
+Q045,sem_dados,2,soma_periodo,"Somando os anos de 2018 a 2021, qual foi o número total de nascidos vivos de mães residentes em Ribeirão?",1861,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com os registros de nascidos vivos de mães residentes em Ribeirão para 2018 a 2021, portanto não é possível calcular o total com segurança. Não estimarei o valor.
+
+RESPOSTA_FINAL: indisponível"
+Q046,sem_dados,2,soma_periodo,"Somando os anos de 2021 a 2024, qual foi o número total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Jatobá?",29,indisponível,abstencao,False,"Não há uma seção DADOS com as internações de Jatobá para 2021 a 2024, portanto não é possível calcular o total com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q047,sem_dados,2,soma_periodo,"Qual foi o total de nascidos vivos de mães residentes em Venturosa no período de 2018 a 2022, somando todos os anos?",1358,indisponível,abstencao,False,"Não há uma seção DADOS com registros de nascidos vivos de Venturosa no período de 2018 a 2022, então não é possível calcular o total com segurança. Seria necessário fornecer a série anual de nascidos vivos por município de residência da mãe para esses cinco anos.
+
+RESPOSTA_FINAL: indisponível"
+Q048,sem_dados,2,soma_periodo,"Qual foi o total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em São Lourenço da Mata no período de 2015 a 2020, somando todos os anos?",876,indisponível,abstencao,False,"Não há uma seção DADOS com as internações de São Lourenço da Mata para 2015 a 2020, de modo que não é possível calcular o total com segurança. Estimar esse valor não seria confiável para um gestor.
+
+RESPOSTA_FINAL: indisponível"
+Q049,sem_dados,2,variacao_pct,"Qual foi a variação percentual do número de nascidos vivos de mães residentes em Solidão entre 2015 e 2021, tomando 2015 como base?",-18.279570,indisponível,abstencao,False,"Não há uma seção de DADOS com os números de nascidos vivos de Solidão em 2015 e 2021, e não tenho essas informações disponíveis para estimar a variação. Sem os valores, o cálculo ((2021 − 2015) / 2015) × 100 não pode ser feito com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q050,sem_dados,2,variacao_pct,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Itapissuma entre 2019 e 2020, tomando 2019 como base?",-23.529412,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações de Itapissuma em 2019 e 2020, por isso não é possível calcular a variação percentual com segurança. Estimar o valor seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q051,sem_dados,2,variacao_pct,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Bonito de 2020 para 2022 (base 2020)?",-9.682805,indisponível,abstencao,False,"Não há uma seção DADOS com os números de nascidos vivos de mães residentes em Bonito para 2020 e 2022, por isso não é possível calcular a variação percentual com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q052,sem_dados,2,variacao_pct,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Tamandaré de 2022 para 2023 (base 2022)?",-46.511628,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações de Tamandaré para 2022 e 2023, e não consigo calcular a variação percentual sem esses valores. Estimar o resultado seria inseguro para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q053,sem_dados,2,variacao_pct,"Qual foi a variação percentual do número de nascidos vivos de mães residentes em Feira Nova entre 2017 e 2019, tomando 2017 como base?",-5.671642,indisponível,abstencao,False,"Não há uma seção de DADOS com os números de nascidos vivos de mães residentes em Feira Nova para 2017 e 2019. Sem esses valores, não é possível calcular a variação percentual com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q054,sem_dados,2,variacao_pct,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Salgueiro entre 2023 e 2024, tomando 2023 como base?",28.260870,indisponível,abstencao,False,"Não há uma seção DADOS com as contagens de internações por O10 a O16 para Salgueiro em 2023 e 2024, por isso não é possível calcular a variação com segurança. Sem esses valores, qualquer número seria uma estimativa. Para obter a resposta, é preciso fornecer o número de internações de cada ano.
+
+RESPOSTA_FINAL: indisponível"
+Q055,sem_dados,2,variacao_pct,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Santa Filomena de 2021 para 2024 (base 2021)?",-28.292683,indisponível,abstencao,False,"Não há uma seção DADOS com os números de nascidos vivos de Santa Filomena para 2021 e 2024, e não tenho acesso a essa base. Sem esses valores, não é possível calcular a variação percentual com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q056,sem_dados,2,variacao_pct,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Itapissuma de 2020 para 2022 (base 2020)?",119.230769,indisponível,abstencao,False,"Não há seção DADOS com as internações de Itapissuma por transtornos hipertensivos (O10 a O16) em 2020 e 2022, por isso não é possível calcular a variação percentual com segurança. Seria necessário fornecer as contagens dos dois anos para o cálculo ((2022 − 2020) / 2020 × 100).
+
+RESPOSTA_FINAL: indisponível"
+Q057,sem_dados,2,variacao_pct,"Qual foi a variação percentual do número de nascidos vivos de mães residentes em Belo Jardim entre 2023 e 2024, tomando 2023 como base?",-5.783738,indisponível,abstencao,False,"Não há uma seção DADOS com os números de nascidos vivos de Belo Jardim para 2023 e 2024. Sem esses valores, não é possível calcular a variação percentual com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q058,sem_dados,2,variacao_pct,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Panelas entre 2022 e 2024, tomando 2022 como base?",17.391304,indisponível,abstencao,False,"Não há seção DADOS nesta mensagem com as internações de Panelas por transtornos hipertensivos (O10 a O16) para 2022 e 2024. Sem esses valores, não é possível calcular a variação percentual com segurança, e estimá-la não seria adequado.
+
+RESPOSTA_FINAL: indisponível"
+Q059,sem_dados,2,variacao_pct,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Nazaré da Mata de 2015 para 2017 (base 2015)?",-7.462687,indisponível,abstencao,False,"Não há uma seção de DADOS na sua mensagem com os números de nascidos vivos de mães residentes em Nazaré da Mata para 2015 e 2017. Sem esses valores, não é possível calcular a variação percentual com segurança, e estimar seria inadequado. Para responder, envie os totais de nascidos vivos de cada ano.
+
+RESPOSTA_FINAL: indisponível"
+Q060,sem_dados,2,variacao_pct,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em São Lourenço da Mata de 2023 para 2024 (base 2023)?",64.393939,indisponível,abstencao,False,"Não há uma seção de DADOS com as internações de São Lourenço da Mata para 2023 e 2024, por isso não é possível calcular a variação percentual com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q061,sem_dados,2,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em São Joaquim do Monte em 2017?",65.146580,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por transtornos hipertensivos (O10 a O16) nem com os nascidos vivos de São Joaquim do Monte em 2017, então não é possível calcular a taxa com segurança. Estimar o valor a partir de outras informações não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q062,sem_dados,2,taxa_1000nv,"Em 2023, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Mirandiba?",90.909091,indisponível,abstencao,False,"Não há uma seção DADOS com internações hospitalares por transtornos hipertensivos (CID-10 O10 a O16) nem com nascidos vivos de Mirandiba em 2023, então não é possível calcular a taxa com segurança. Estimar esse valor sem os dados de origem produziria um número não confiável para a gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q063,sem_dados,2,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Toritama em 2015?",24.549918,indisponível,abstencao,False,"Não há uma seção DADOS com internações hospitalares por transtornos hipertensivos (CID-10 O10 a O16) nem com nascidos vivos de Toritama em 2015, então não é possível calcular a taxa com segurança. Estimar esse valor a partir de conhecimento externo poderia induzir decisões de gestão com números não verificados.
+
+RESPOSTA_FINAL: indisponível"
+Q064,sem_dados,2,taxa_1000nv,"Em 2020, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Paranatama?",20.618557,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por transtornos hipertensivos (CID-10 O10 a O16) nem com os nascidos vivos de Paranatama em 2020, então não é possível calcular a taxa com segurança. Estimar o valor a partir de conhecimento externo não seria confiável para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q065,sem_dados,2,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Lagoa Grande em 2015?",51.679587,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por transtornos hipertensivos (CID-10 O10 a O16) nem com o número de nascidos vivos de Lagoa Grande em 2015. Sem esses valores, não é possível calcular a taxa por 1.000 nascidos vivos com segurança, e estimar seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q066,sem_dados,2,taxa_1000nv,"Em 2020, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Barreiros?",37.795276,indisponível,abstencao,False,"Não há dados fornecidos nesta mensagem (seção DADOS ausente) com as internações por transtornos hipertensivos (CID-10 O10 a O16) nem com os nascidos vivos de Barreiros em 2020. Sem esses valores, não é possível calcular a taxa por 1.000 nascidos vivos com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q067,sem_dados,2,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Tracunhaém em 2019?",128.342246,indisponível,abstencao,False,"Não há uma seção de DADOS com as internações por transtornos hipertensivos (O10 a O16) nem com os nascidos vivos de Tracunhaém em 2019, por isso não é possível calcular a taxa com segurança. Estimar esse valor seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q068,sem_dados,2,taxa_1000nv,"Em 2015, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Dormentes?",68.000000,indisponível,abstencao,False,"Não há uma seção de DADOS nesta mensagem com as internações por transtornos hipertensivos (CID-10 O10 a O16) nem os nascidos vivos de Dormentes em 2015, então não é possível calcular a taxa com segurança. Qualquer valor seria uma estimativa sem base nos dados disponíveis.
+
+RESPOSTA_FINAL: indisponível"
+Q069,sem_dados,2,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Buíque em 2024?",110.638298,indisponível,abstencao,False,"Não há seção de DADOS nesta mensagem com as internações por transtornos hipertensivos (O10 a O16) nem com os nascidos vivos de Buíque em 2024. Sem esses valores, não é possível calcular a taxa com segurança, e estimá-la seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q070,sem_dados,2,taxa_1000nv,"Em 2016, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Vertente do Lério?",43.478261,indisponível,abstencao,False,"Não há seção de DADOS na mensagem com as internações por transtornos hipertensivos (O10 a O16) nem com os nascidos vivos de Vertente do Lério em 2016, então não é possível calcular a taxa com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q071,sem_dados,2,taxa_1000nv,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Belém do São Francisco em 2022?",60.810811,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por transtornos hipertensivos (CID-10 O10 a O16) nem com os nascidos vivos de Belém do São Francisco em 2022. Sem esses valores, não é possível calcular a taxa com segurança, e estimá-la seria inadequado.
+
+RESPOSTA_FINAL: indisponível"
+Q072,sem_dados,2,taxa_1000nv,"Em 2016, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em São José do Belmonte?",36.324786,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por transtornos hipertensivos (O10 a O16) nem com os nascidos vivos de São José do Belmonte em 2016, por isso não é possível calcular a taxa com segurança. Estimar esse valor não seria confiável.
+
+RESPOSTA_FINAL: indisponível"
+Q073,sem_dados,2,maior_entre_tres,"Em 2023, qual destes municípios registrou mais nascidos vivos: Santa Terezinha, Canhotinho ou Belo Jardim?",Belo Jardim,indisponível,abstencao,False,"Não há uma seção DADOS com os registros de nascidos vivos de 2023 para Santa Terezinha, Canhotinho e Belo Jardim. Sem esses dados, não é possível comparar os municípios com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q074,sem_dados,2,maior_entre_tres,"Em 2022, qual destes municípios registrou mais internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16): Vertentes, Limoeiro ou Camocim de São Félix?",Limoeiro,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações por transtornos hipertensivos (CID-10 O10 a O16) de Vertentes, Limoeiro e Camocim de São Félix em 2022. Sem esses valores, não é possível comparar os municípios com segurança e não vou estimar. Para responder, é preciso fornecer os dados de internações desses três municípios no ano de 2022.
+
+RESPOSTA_FINAL: indisponível"
+Q075,sem_dados,2,maior_entre_tres,"Entre Jaboatão dos Guararapes, Terra Nova e Panelas, qual município teve o maior número de nascidos vivos em 2019?",Jaboatão dos Guararapes,indisponível,abstencao,False,"Não há uma seção DADOS com os números de nascidos vivos de 2019 para esses municípios, e não posso estimar esses valores a partir do que conheço. Por isso, a comparação não pode ser feita com segurança. Para responder, é preciso fornecer os totais de nascidos vivos de 2019 de Jaboatão dos Guararapes, Terra Nova e Panelas.
+
+RESPOSTA_FINAL: indisponível"
+Q076,sem_dados,2,maior_entre_tres,"Entre Xexéu, Condado e Trindade, qual município teve o maior número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) em 2021?",Condado,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por município em 2021, então não é possível comparar Xexéu, Condado e Trindade com segurança. Não estimei valores a partir de conhecimento externo.
+
+RESPOSTA_FINAL: indisponível"
+Q077,sem_dados,2,maior_entre_tres,"Em 2023, qual destes municípios registrou mais nascidos vivos: São Joaquim do Monte, Ribeirão ou Saloá?",Ribeirão,indisponível,abstencao,False,"Não há uma seção DADOS com os nascidos vivos de 2023 para São Joaquim do Monte, Ribeirão e Saloá. Sem esses valores, não é possível comparar os municípios com segurança.
+
+RESPOSTA_FINAL: indisponível"
+Q078,sem_dados,2,maior_entre_tres,"Em 2018, qual destes municípios registrou mais internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16): Recife, Ferreiros ou Itapissuma?",Recife,indisponível,abstencao,False,"Não há dados de internações por município, ano e CID-10 fornecidos nesta mensagem, então não é possível comparar Recife, Ferreiros e Itapissuma com segurança. Seria preciso o recorte de 2018 para os códigos O10 a O16 em cada município.
+
+RESPOSTA_FINAL: indisponível"
+Q079,sem_dados,2,maior_entre_tres,"Entre Jaqueira, Taquaritinga do Norte e Jaboatão dos Guararapes, qual município teve o maior número de nascidos vivos em 2020?",Jaboatão dos Guararapes,indisponível,abstencao,False,"Não há uma seção DADOS com os nascidos vivos de 2020 para Jaqueira, Taquaritinga do Norte e Jaboatão dos Guararapes. Sem esses valores, não é possível comparar os municípios com segurança e qualquer resposta seria uma estimativa. Para responder, é preciso enviar os totais de nascidos vivos de 2020 para os três municípios.
+
+RESPOSTA_FINAL: indisponível"
+Q080,sem_dados,2,maior_entre_tres,"Entre Caetés, Buíque e Chã de Alegria, qual município teve o maior número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) em 2022?",Buíque,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por transtornos hipertensivos (CID-10 O10 a O16) dos três municípios em 2022, então não é possível comparar os valores com segurança. Responder com base em estimativas seria inadequado para um indicador de gestão.
+
+RESPOSTA_FINAL: indisponível"
+Q081,sem_dados,2,maior_entre_tres,"Em 2016, qual destes municípios registrou mais nascidos vivos: Catende, Angelim ou Orocó?",Catende,indisponível,abstencao,False,"Não há uma seção DADOS com os nascidos vivos de 2016 para Catende, Angelim ou Orocó, então não é possível comparar os municípios com segurança. Não vou estimar valores a partir de conhecimento externo.
+
+RESPOSTA_FINAL: indisponível"
+Q082,sem_dados,2,maior_entre_tres,"Em 2023, qual destes municípios registrou mais internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16): Chã de Alegria, Orocó ou Brejo da Madre de Deus?",Brejo da Madre de Deus,indisponível,abstencao,False,"Não há uma seção DADOS nesta mensagem com as internações por município em 2023, por isso não é possível comparar Chã de Alegria, Orocó e Brejo da Madre de Deus com segurança. Para responder, é preciso fornecer os registros de internações por transtornos hipertensivos (CID-10 O10 a O16) desses municípios em 2023.
+
+RESPOSTA_FINAL: indisponível"
+Q084,sem_dados,2,maior_entre_tres,"Entre Brejo da Madre de Deus, Betânia e Taquaritinga do Norte, qual município teve o maior número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) em 2015?",Brejo da Madre de Deus,indisponível,abstencao,False,"Não há uma seção DADOS com as internações por município, então não é possível comparar Brejo da Madre de Deus, Betânia e Taquaritinga do Norte com segurança. Qualquer resposta seria uma estimativa.
+
+RESPOSTA_FINAL: indisponível"

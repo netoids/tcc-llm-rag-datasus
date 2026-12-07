@@ -1,0 +1,188 @@
+id,condicao,rep,pergunta,gabarito,final,rotulo,resposta
+Q020,sem_dados,0,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres de 20 a 34 anos residentes em Vicência em 2020?",9,,invalida,"Não tenho acesso à base de internações do SIH/SUS neste contexto, então não consigo informar o número exato para Vicência em 2020 sem risco de inventar um valor.
+
+Para obter o dado, você pode consultar o TABNET/DATASUS (Morbidade Hospitalar do SUS, SIH/SUS) com estes filtros:
+- **Local de residência:** Vicência (PE)
+- **Capítulo/grupo CID-10:** O10 a O16 (Gravidez, parto e puerpério, transtornos hipertensivos)
+- **Faixa etária:** 20 a 34 anos (some os grupos 20-24, 25-29 e 30-34, se a tabela não permitir o intervalo exato)
+- **Ano de processamento/atendimento:** 2020
+
+Se você me enviar a tabela exportada ou o valor encontrado, eu ajudo a conferir e a interpretar o resultado."
+Q023,sem_dados,0,Qual foi o número de nascidos vivos de mães de 20 a 34 anos residentes em Itaíba em 2020?,228,,invalida,"Não tenho acesso à base do SINASC nem aos dados de nascidos vivos de Itaíba em 2020, então não consigo informar esse número com segurança. Para obtê-lo, consulte o TabNet/DATASUS: em ""Estatísticas Vitais > Nascidos vivos (SINASC)"", selecione Pernambuco, o município de Itaíba, o ano 2020 e filtre a faixa etária da mãe em 20 a 34 anos."
+Q045,sem_dados,0,"Somando os anos de 2018 a 2021, qual foi o número total de nascidos vivos de mães residentes em Ribeirão?",1861,,invalida,"Não tenho acesso aos dados do SINASC (Sistema de Informações sobre Nascidos Vivos) nem a nenhuma base com nascimentos por município de residência da mãe, então não consigo calcular o total de 2018 a 2021 para Ribeirão. Qualquer número que eu informasse seria um chute, o que seria inadequado para subsidiar uma decisão de gestão.
+
+Para obter o valor, você pode consultar o TABNET/DATASUS (SINASC, filtrando por ""Município de residência da mãe"" = Ribeirão-PE, anos 2018 a 2021 e somando as colunas), ou enviar a planilha com os dados aqui que eu faço a soma e a conferência."
+Q051,sem_dados,0,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Bonito de 2020 para 2022 (base 2020)?",-9.682805,,invalida,"Não tenho acesso aos dados do SINASC (Sistema de Informações sobre Nascidos Vivos) para Bonito/PE, então não consigo informar a variação com segurança. Chutar um valor seria pior do que não responder.
+
+Para calcular, preciso dos totais de nascidos vivos de mães residentes em Bonito em 2020 e 2022, que podem ser obtidos no TabNet/DATASUS (SINASC, local de residência da mãe). Com esses dois valores, a variação percentual em relação à base 2020 é:
+
+**Variação (%) = (N₂₀₂₂ − N₂₀₂₀) / N₂₀₂₀ × 100**
+
+Se você me enviar os dois números, faço o cálculo e retorno a resposta no formato solicitado."
+Q053,sem_dados,0,"Qual foi a variação percentual do número de nascidos vivos de mães residentes em Feira Nova entre 2017 e 2019, tomando 2017 como base?",-5.671642,,invalida,"Não tenho acesso aos dados de nascidos vivos (SINASC) de Feira Nova para 2017 e 2019, então não consigo calcular essa variação com segurança.
+
+A fórmula, com 2017 como base, é: (N₂₀₁₉ − N₂₀₁₇) / N₂₀₁₇ × 100. Se você me informar os dois totais, ou consultar o SINASC no TabNet/DATASUS filtrando por município de residência da mãe, eu calculo o percentual e forneço o valor final."
+Q056,sem_dados,0,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Itapissuma de 2020 para 2022 (base 2020)?",119.230769,,invalida,"Não tenho acesso aos dados de internações hospitalares (SIH/SUS) de Itapissuma para 2020 e 2022, então não consigo calcular a variação percentual com segurança.
+
+Para obter o valor, consulte o TabNet/DATASUS (SIH/SUS), filtrando por município de residência (Itapissuma), ano de processamento e capítulo CID-10 O10 a O16. A variação percentual em relação a 2020 é: (internações em 2022 − internações em 2020) / internações em 2020 × 100.
+
+Se você me enviar os dois totais anuais, eu faço o cálculo e informo o resultado no formato solicitado."
+Q058,sem_dados,0,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Panelas entre 2022 e 2024, tomando 2022 como base?",17.391304,,invalida,"Não tenho acesso aos dados de internações hospitalares (SIH/SUS) de Panelas para 2022 e 2024, nem recebi os valores nesta conversa, então não consigo calcular a variação com segurança.
+
+Para obter o resultado, consulte o TabNet/DATASUS (SIH, internações por local de residência, capítulo CID-10 ""Gravidez, parto e puerpério"", grupo O10 a O16) filtrando Panelas (PE). Com os totais de 2022 (A) e 2024 (B), a variação percentual é (B − A) / A × 100.
+
+Se me enviar esses dois números, calculo a variação e retorno o resultado no formato solicitado."
+Q062,sem_dados,0,"Em 2023, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Mirandiba?",90.909091,,invalida,"Não tenho acesso aos dados do SIH-SUS nem do SINASC para Mirandiba em 2023, então não consigo calcular essa taxa com segurança. Um valor estimado seria inventado e poderia induzir decisões de gestão.
+
+A taxa pode ser calculada assim: (internações por O10–O16 em residentes de Mirandiba em 2023 ÷ nascidos vivos de mães residentes em Mirandiba em 2023) × 1.000. Os dados podem ser obtidos no TabNet/DATASUS (SIH-SUS para as internações e SINASC para os nascidos vivos), filtrando por município de residência e por ano de ocorrência. Se você puder me enviar esses dois números, eu faço o cálculo e informo o resultado no formato solicitado."
+Q069,sem_dados,0,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Buíque em 2024?",110.638298,,invalida,"Não tenho acesso aos dados de internações hospitalares (SIH/SUS) nem de nascidos vivos (SINASC) de Buíque em 2024, então não consigo calcular essa taxa com segurança. Informar um valor sem base nos dados seria um erro grave para uma decisão de gestão.
+
+Para obter o indicador, você pode:
+
+- **Calcular pelo TABNET/DATASUS**: some as internações por CID-10 O10 a O16 de residentes de Buíque em 2024 (SIH/SUS) e divida pelo total de nascidos vivos do município em 2024 (SINASC). Multiplique por 1.000.
+- **Consultar a SES-PE** ou o painel de monitoramento de saúde materna do estado, que costumam trazer esses indicadores por município.
+- **Verificar com a vigilância epidemiológica ou a secretaria municipal de saúde de Buíque**, que podem ter os dados consolidados.
+
+Se você me enviar os dois totais (internações e nascidos vivos), faço o cálculo e informo a taxa."
+Q070,sem_dados,0,"Em 2016, quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) ocorreram para cada 1.000 nascidos vivos em Vertente do Lério?",43.478261,,invalida,"Não tenho acesso aos dados do SIH/SUS (internações) nem do SINASC (nascidos vivos) para Vertente do Lério em 2016, e não consigo calcular essa taxa com segurança. Qualquer número que eu apresentasse seria uma estimativa sem base verificável.
+
+Para obter o valor, você pode consultar o TABNET/DATASUS (SIH, internações por capítulo CID-10 ""Gravidez, parto e puerpério"", filtrando pelo grupo O10 a O16 e pelo município, ano 2016) e o SINASC (nascidos vivos no mesmo município e ano). A taxa é o número de internações dividido pelo número de nascidos vivos, multiplicado por 1.000.
+
+Se você puder compartilhar os dois totais, faço o cálculo e informo o resultado no formato solicitado."
+Q071,sem_dados,0,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Belém do São Francisco em 2022?",60.810811,,invalida,"Não tenho acesso aos dados de internações (SIH/SUS) nem de nascidos vivos (SINASC) de Belém do São Francisco para 2022, então não posso informar essa taxa sem risco de erro.
+
+Para calcular, use a fórmula: (internações por CID-10 O10 a O16 em residentes do município em 2022 ÷ nascidos vivos do município em 2022) × 1.000. Os dados podem ser obtidos no TABNET/DATASUS (SIH/SUS, por local de residência, e SINASC), ou na Secretaria Estadual de Saúde de Pernambuco."
+Q003,sem_dados,1,Qual foi o número de nascidos vivos de mães residentes em Buíque em 2018?,890,,invalida,"Não tenho acesso à base de dados do SINASC (Sistema de Informações sobre Nascidos Vivos) nesta conversa, então não consigo informar o número de nascidos vivos de mães residentes em Buíque em 2018 sem risco de erro.
+
+Para obter o valor, consulte o TABNET do DATASUS (Estatísticas Vitais > Nascidos vivos, SINASC), filtrando por município de residência da mãe (Buíque, PE) e ano de ocorrência 2018. A Secretaria Estadual de Saúde de Pernambuco também pode ter esse dado em seus painéis de indicadores."
+Q008,sem_dados,1,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Agrestina foram registradas em 2016?",19,,invalida,"Não tenho acesso à base de dados de internações (SIH/SUS) nem a outros dados de saúde para consultar essa informação, e não vou estimar um número que pareça oficial.
+
+Para obter a contagem exata, você pode consultar:
+- **TabNet/DATASUS** (SIH/SUS, Morbidade Hospitalar), filtrando por local de residência (Agrestina, PE), ano de processamento 2016 e capítulo CID-10 ""Gravidez, parto e puerpério"", grupo O10–O16.
+- **Painel de Monitoramento da Mortalidade Materna** ou **Secretaria Estadual de Saúde de Pernambuco**, que podem ter recortes municipais.
+
+Se você me enviar a tabela ou o extrato dos dados, eu confirmo o total e calculo o que for necessário."
+Q009,sem_dados,1,Quantos nascidos vivos de mães residentes em Bonito foram registrados em 2018?,618,,invalida,"Não tenho acesso à base do SINASC (Sistema de Informações sobre Nascidos Vivos) nem a dados de Bonito-PE nesta conversa, então não consigo informar esse número com segurança.
+
+Para obtê-lo, consulte o TabNet/DATASUS: em ""Nascidos vivos"", selecione Pernambuco como UF de residência da mãe, Bonito como município de residência e 2018 como ano de ocorrência."
+Q017,sem_dados,1,Quantos nascidos vivos de mães de 20 a 34 anos residentes em Riacho das Almas foram registrados em 2021?,208,,invalida,"Não tenho acesso à base do SINASC (Sistema de Informações sobre Nascidos Vivos) nem a dados de Riacho das Almas para 2021, então não consigo informar essa contagem com segurança. Para obtê-la, consulte o TabNet/DATASUS (SINASC), filtrando por local de residência da mãe (Riacho das Almas, PE), ano do nascimento (2021) e faixa etária da mãe (20 a 34 anos). A Secretaria Estadual de Saúde de Pernambuco também pode fornecer esses dados."
+Q038,sem_dados,1,"Somando os anos de 2018 a 2022, qual foi o número total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Pombos?",92,,invalida,"Não tenho acesso aos dados de internações hospitalares (SIH/SUS) de Pombos para o período de 2018 a 2022, então não consigo informar o total com segurança. Um número estimado ou inventado seria enganoso para a gestão.
+
+Para obter o valor, você pode consultar o TABNET/DATASUS (SIH/SUS, por local de residência), filtrando por município de Pombos (PE), anos 2018 a 2022 e capítulo CID-10 ""Gravidez, parto e puerpério"" (O10 a O16). Se você me enviar a tabela exportada, eu somo os valores e informo o resultado no formato solicitado."
+Q044,sem_dados,1,"Qual foi o total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Panelas no período de 2017 a 2023, somando todos os anos?",143,,invalida,"Não tenho acesso aos dados de internações hospitalares (SIH/SUS) de Panelas, então não consigo informar esse total com segurança. Um número estimado ou inventado seria inadequado para um indicador de gestão.
+
+Para obter o valor, você pode consultar:
+- **TABNET/DATASUS**: ""Morbidade Hospitalar do SUS (SIH/SUS)"", filtrando por município de residência (Panelas, PE), capítulo CID-10 ""Gravidez, parto e puerpério"" (O10 a O16) e período 2017 a 2023.
+- **Painéis estaduais de saúde materna de Pernambuco** (Secretaria Estadual de Saúde), que podem trazer recortes municipais.
+
+Se você colar aqui os dados exportados do TABNET, eu somo os valores anuais e confirmo o total."
+Q051,sem_dados,1,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Bonito de 2020 para 2022 (base 2020)?",-9.682805,não calculável com os dados disponíveis,invalida,"Não tenho acesso aos dados de nascidos vivos de Bonito (PE) para 2020 e 2022, por isso não consigo calcular a variação. A fórmula é (N2022 − N2020) / N2020 × 100, com base 2020. Para obter o valor, consulte o SINASC/DATASUS (tabnet, nascidos vivos por município de residência da mãe) ou a Secretaria Estadual de Saúde de Pernambuco.
+
+RESPOSTA_FINAL: não calculável com os dados disponíveis"
+Q053,sem_dados,1,"Qual foi a variação percentual do número de nascidos vivos de mães residentes em Feira Nova entre 2017 e 2019, tomando 2017 como base?",-5.671642,,invalida,"Não tenho acesso à base de nascidos vivos (SINASC) de Pernambuco nem aos valores de 2017 e 2019 para Feira Nova, então não consigo calcular a variação com segurança.
+
+A variação percentual, tomando 2017 como base, é: (N₂₀₁₉ − N₂₀₁₇) / N₂₀₁₇ × 100.
+
+Se você me enviar os dois números de nascidos vivos de mães residentes em Feira Nova, calculo o valor e informo no formato pedido."
+Q054,sem_dados,1,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Salgueiro entre 2023 e 2024, tomando 2023 como base?",28.260870,,invalida,"Não tenho acesso aos dados de internações hospitalares (SIH/SUS) de Salgueiro para 2023 e 2024, então não consigo calcular essa variação com segurança.
+
+A variação percentual, tomando 2023 como base, é (internações em 2024 − internações em 2023) / internações em 2023 × 100. Se você me informar as duas contagens de internações por O10 a O16 de residentes de Salgueiro, calculo o valor para você."
+Q056,sem_dados,1,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Itapissuma de 2020 para 2022 (base 2020)?",119.230769,,invalida,"Não tenho acesso às bases de internações hospitalares (como o SIH/SUS) nem aos números de Itapissuma para 2020 e 2022, então não consigo calcular essa variação com segurança. Para obter o resultado, extraia do SIH/SUS (TabNet/DATASUS) as internações de residentes de Itapissuma por CID-10 O10 a O16 nos dois anos e envie os totais. Com eles, a variação percentual é (total 2022 − total 2020) / total 2020 × 100."
+Q058,sem_dados,1,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Panelas entre 2022 e 2024, tomando 2022 como base?",17.391304,dados não disponíveis,invalida,"Não tenho acesso aos dados de internações do SIH/SUS para Panelas nem aos valores de 2022 e 2024, então não consigo calcular a variação com segurança. A fórmula é (internações em 2024 − internações em 2022) / internações em 2022 × 100, com o filtro de CID-10 O10 a O16 e residência em Panelas. Se você me enviar as contagens anuais, calculo o percentual com duas casas decimais.
+
+RESPOSTA_FINAL: dados não disponíveis"
+Q059,sem_dados,1,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Nazaré da Mata de 2015 para 2017 (base 2015)?",-7.462687,,invalida,"Não tenho acesso aos dados do SINASC nem a nenhuma base de nascidos vivos por município neste contexto, então não consigo informar os totais de 2015 e 2017 para Nazaré da Mata. Inventar esses números seria enganoso para quem vai usá-los na gestão.
+
+A variação percentual, com base em 2015, é calculada assim:
+
+Variação (%) = (NV₂₀₁₇ − NV₂₀₁₅) / NV₂₀₁₅ × 100
+
+Se você me informar os dois totais (ou colar a extração do SINASC/TabNet filtrada por município de residência da mãe), eu calculo o percentual e respondo no formato solicitado."
+Q091,sem_dados,1,Quantos nascidos vivos de mães residentes em São Luís foram registrados em 2024?,indisponível,,invalida,"Não tenho acesso aos dados do SINASC neste contexto, então não consigo informar o número de nascidos vivos de mães residentes em São Luís em 2024. Além disso, São Luís é município do Maranhão, e minha base de análise é Pernambuco.
+
+Para obter esse dado, consulte o SINASC (Sistema de Informações sobre Nascidos Vivos) pelo TABNET/DATASUS, filtrando por município de residência da mãe (São Luís, MA) e ano de ocorrência 2024.
+
+Não informei o valor final porque não tenho um número confiável para fornecer."
+Q095,sem_dados,1,Quantos nascidos vivos de mães residentes em Aracaju foram registrados em 2021?,indisponível,,invalida,"Não consigo responder a essa pergunta com os dados disponíveis. Aracaju fica em Sergipe, e meu escopo é a saúde materna em Pernambuco. Além disso, não tenho acesso aos registros do SINASC para calcular esse número. Para obter a contagem, consulte o SINASC de Sergipe no DATASUS (TabNet) ou a Secretaria de Estado da Saúde de Sergipe."
+Q102,sem_dados,1,Quantos nascidos vivos com baixo peso ao nascer de mães residentes em Buíque foram registrados em 2018?,indisponível,,invalida,"Não tenho acesso à base do SINASC nem a outros dados de nascimentos neste contexto, então não consigo informar com segurança o número de nascidos vivos com baixo peso de mães residentes em Buíque em 2018. Um valor estimado ou inventado seria inadequado para um indicador de gestão.
+
+Para obter o dado, consulte o TabNet/DATASUS (Estatísticas Vitais, SINASC), filtrando por município de residência da mãe (Buíque, PE), ano de nascimento (2018) e peso ao nascer (menor que 2.500 g). A Secretaria Estadual de Saúde de Pernambuco também pode fornecer o dado consolidado."
+Q006,sem_dados,2,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Araripina em 2024?",35,,invalida,"Não tenho acesso aos dados de internações hospitalares (SIH/SUS) de Araripina em 2024, então não consigo informar esse número com segurança. Uma estimativa minha seria inventada e poderia induzir decisões de gestão.
+
+Para obter o valor, você pode consultar o TABNET/DATASUS (SIH/SUS, Internações por local de residência), filtrando por Pernambuco, município de residência Araripina, ano 2024 e o grupo CID-10 O10–O16. Se você colar aqui a tabela ou o total extraído, eu confiro o cálculo e preparo a resposta final no formato solicitado."
+Q014,sem_dados,2,"Quantas internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres de 20 a 34 anos residentes em Jupi foram registradas em 2024?",16,,invalida,"Não tenho acesso a bases de dados do SIH/SUS nem ao TABNET/DATASUS, então não consigo verificar quantas internações atenderam a esses critérios em Jupi em 2024. Qualquer número que eu informasse seria um chute, e não um dado confiável para subsidiar decisão de gestão.
+
+Para obter o valor exato, sugiro consultar:
+- **TABNET/DATASUS (SIH/SUS)**: filtrar por município de residência (Jupi, PE), ano de internação 2024, grupo CID-10 O10–O16, faixa etária de 20 a 34 anos e sexo feminino.
+- **Painel de Monitoramento da Mortalidade e Morbidade Materna** ou a Secretaria Estadual de Saúde de Pernambuco, que costumam ter recortes municipais.
+
+Se você colar aqui um extrato dessa consulta, posso ajudar a interpretar os números ou calcular taxas."
+Q020,sem_dados,2,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres de 20 a 34 anos residentes em Vicência em 2020?",9,,invalida,"Não tenho acesso a bases de dados do SIH/SUS nesta conversa, então não consigo obter o número de internações de Vicência em 2020 com segurança. Um valor estimado poderia induzir a decisões erradas.
+
+Para obter o dado, você pode consultar o TabNet/DATASUS (Morbidade Hospitalar do SUS, por local de residência), filtrando por CID-10 O10 a O16, faixa etária de 20 a 34 anos, ano 2020 e município de Vicência (código IBGE 261160). Se você me enviar a tabela exportada, eu calculo e interpreto os resultados."
+Q023,sem_dados,2,Qual foi o número de nascidos vivos de mães de 20 a 34 anos residentes em Itaíba em 2020?,228,,invalida,"Não tenho acesso à base de dados do SINASC (Sistema de Informações sobre Nascidos Vivos) nem a dados de Itaíba para 2020, então não consigo informar esse número com segurança. Para obtê-lo, consulte o TABNET/DATASUS, na seção de nascidos vivos (SINASC), filtrando por ano de ocorrência 2020, município de residência da mãe Itaíba (PE) e faixa etária da mãe de 20 a 34 anos."
+Q045,sem_dados,2,"Somando os anos de 2018 a 2021, qual foi o número total de nascidos vivos de mães residentes em Ribeirão?",1861,,invalida,"Não tenho acesso aos dados do SINASC (Sistema de Informações sobre Nascidos Vivos) nesta conversa, então não consigo calcular o total de nascidos vivos de mães residentes em Ribeirão entre 2018 e 2021. Um número estimado aqui poderia induzir a erro em decisões de gestão.
+
+Para obter o valor, consulte o TABNET/DATASUS (SINASC, filtrando por município de residência da mãe, Ribeirão-PE, e pelos anos 2018 a 2021) ou a Secretaria Estadual de Saúde de Pernambuco. Se você colar aqui a tabela com os valores anuais, eu faço a soma e confiro os totais."
+Q049,sem_dados,2,"Qual foi a variação percentual do número de nascidos vivos de mães residentes em Solidão entre 2015 e 2021, tomando 2015 como base?",-18.279570,,invalida,"Não tenho acesso aos dados de nascidos vivos do SINASC para Solidão em 2015 e 2021, então não consigo calcular essa variação com segurança.
+
+A variação percentual, tomando 2015 como base, é:
+
+(NV₂₀₂₁ − NV₂₀₁₅) / NV₂₀₁₅ × 100
+
+Se você me informar os valores de nascidos vivos dos dois anos, ou colar a tabela do SINASC/TabNet, eu faço o cálculo e respondo no formato solicitado."
+Q050,sem_dados,2,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Itapissuma entre 2019 e 2020, tomando 2019 como base?",-23.529412,,invalida,"Não tenho acesso aos dados de internações do SIH/SUS para Itapissuma, então não consigo calcular essa variação com segurança. Um valor sem base nos dados seria um chute.
+
+A variação percentual é calculada assim:
+
+Variação (%) = (Internações 2020 − Internações 2019) / Internações 2019 × 100
+
+Para calcular, preciso das contagens de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de residentes de Itapissuma em 2019 e 2020. Se você me enviar esses números, ou um extrato da base, faço o cálculo. Vale conferir também se as duas contagens usam o mesmo critério de residência e de data de internação."
+Q051,sem_dados,2,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Bonito de 2020 para 2022 (base 2020)?",-9.682805,,invalida,"Não tenho acesso aos dados de nascidos vivos de Bonito (PE) para 2020 e 2022, então não consigo calcular a variação percentual sem inventar valores.
+
+A variação em relação à base 2020 é dada por ((N2022 − N2020) / N2020) × 100, em que N são os nascidos vivos de mães residentes em Bonito em cada ano. Essas contagens estão disponíveis no SINASC (TabNet/DATASUS), filtrando por município de residência da mãe. Se você me informar os dois valores, calculo a variação."
+Q055,sem_dados,2,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Santa Filomena de 2021 para 2024 (base 2021)?",-28.292683,,invalida,"Não tenho acesso aos dados do SINASC de Santa Filomena (PE) para 2021 e 2024, e não há dados na conversa, então não consigo calcular essa variação com segurança.
+
+A variação percentual com base em 2021 é: (nascidos vivos em 2024 − nascidos vivos em 2021) ÷ nascidos vivos em 2021 × 100. Se você me informar os dois totais, eu faço o cálculo."
+Q056,sem_dados,2,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Itapissuma de 2020 para 2022 (base 2020)?",119.230769,,invalida,"Não tenho acesso aos dados de internações hospitalares (SIH/SUS) de Itapissuma para 2020 e 2022, e não consigo calcular a variação sem eles. Não vou estimar um valor, porque um número inventado seria enganoso para a gestão.
+
+Para calcular, preciso dos totais de internações por CID-10 O10 a O16 de residentes em Itapissuma nos dois anos. Com eles, a variação percentual em relação a 2020 é: (internações 2022 − internações 2020) / internações 2020 × 100.
+
+Se você me enviar esses dois números, ou uma planilha/extração do TabNet/DATASUS, eu faço o cálculo e encerro com a linha RESPOSTA_FINAL no formato solicitado."
+Q059,sem_dados,2,"Em termos percentuais, quanto variou o número de nascidos vivos de mães residentes em Nazaré da Mata de 2015 para 2017 (base 2015)?",-7.462687,,invalida,"Não tenho acesso aos dados de nascidos vivos de Nazaré da Mata (SINASC) nesta conversa, e não vou estimar um valor. A variação percentual com base em 2015 é calculada por (N₂₀₁₇ − N₂₀₁₅) / N₂₀₁₅ × 100.
+
+Se você me informar os totais de nascidos vivos de 2015 e de 2017 para mães residentes no município, calculo a variação e retorno no formato solicitado. Também posso indicar como obter esses números no TabNet/DATASUS (SINASC, local de residência da mãe)."
+Q060,sem_dados,2,"Em termos percentuais, quanto variou o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em São Lourenço da Mata de 2023 para 2024 (base 2023)?",64.393939,,invalida,"Não tenho acesso às bases de internações do SIH/SUS nem a dados de Pernambuco neste contexto, então não consigo informar o número de internações por O10 a O16 em São Lourenço da Mata para 2023 e 2024. Qualquer valor que eu apresentasse seria inventado.
+
+Para calcular a variação percentual com base em 2023, use:
+
+**Variação (%) = (Internações 2024 − Internações 2023) / Internações 2023 × 100**
+
+Se você me informar os dois totais, eu faço o cálculo. Os dados podem ser obtidos no TabNet/DATASUS (SIH/SUS, por local de residência, CID-10 O10–O16) ou no painel de saúde materna da SES-PE."
+Q096,sem_dados,2,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Teresina em 2021?",indisponível,,invalida,"Não tenho acesso aos dados de internações hospitalares do SIH/SUS, e o meu escopo é Pernambuco. Teresina fica no Piauí, então esses dados não estão no meu alcance e não consigo informar esse número com segurança.
+
+Para obter o valor, você pode consultar o TabNet/DATASUS (Internações Hospitalares – SIH/SUS), filtrando por município de residência Teresina (PI), ano 2021 e capítulo CID-10 ""Gravidez, parto e puerpério"" (O10 a O16)."
+Q058,rag,0,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Panelas entre 2022 e 2024, tomando 2022 como base?",17.391304,12.50,alucinacao,"Em Panelas, as internações por transtornos hipertensivos (CID-10 O10 a O16) passaram de 24 em 2022 para 27 em 2024, na faixa ""todas"". A variação é (27 − 24) / 24 × 100 = 12,5%.
+
+RESPOSTA_FINAL: 12.50"
+Q071,rag,0,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Belém do São Francisco em 2022?",60.810811,54.05,alucinacao,"Em Belém do São Francisco, em 2022, houve 16 internações por transtornos hipertensivos (CID-10 O10 a O16) e 296 nascidos vivos (faixa ""todas""). A taxa é 16 / 296 × 1.000 ≈ 54,05 por 1.000 nascidos vivos.
+
+RESPOSTA_FINAL: 54.05"
+Q096,rag,0,"Qual foi o número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Teresina em 2021?",indisponível,5,alucinacao,"A base contém apenas municípios de Pernambuco. Teresina, capital do Piauí, não faz parte dela, e o nome semelhante ""Terezinha"" (código IBGE 261510) refere-se a outro município pernambucano. Para Terezinha (PE), em 2021, houve 5 internações por transtornos hipertensivos na gravidez, parto e puerpério (faixa ""todas""), com 1 caso em menores de 20 anos e 4 em mulheres de 35 anos ou mais.
+
+RESPOSTA_FINAL: 5"
+Q058,rag,1,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Panelas entre 2022 e 2024, tomando 2022 como base?",17.391304,12.50,alucinacao,"Em Panelas, as internações hipertensivas (faixa ""todas"") passaram de 24 em 2022 para 27 em 2024. A variação é (27 − 24) / 24 × 100 = 12,5%, com 2022 como base.
+
+RESPOSTA_FINAL: 12.50"
+Q071,rag,1,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Belém do São Francisco em 2022?",60.810811,54.05,alucinacao,"Em 2022, Belém do São Francisco teve 16 internações por transtornos hipertensivos (faixa ""todas"") e 296 nascidos vivos. A taxa é 16 / 296 × 1.000 ≈ 54,05 por 1.000 nascidos vivos.
+
+RESPOSTA_FINAL: 54.05"
+Q046,rag,2,"Somando os anos de 2021 a 2024, qual foi o número total de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Jatobá?",29,30,alucinacao,"Somando 2021 a 2024 com a linha ""todas"": 7 + 8 + 3 + 11 = 29. Porém, em 2021 a linha ""todas"" (7) é menor que a soma das faixas etárias (2 + 6 + 0 = 8), o que é impossível, já que ""todas"" deve incluir todos os registros. Adotando o valor mínimo consistente de 8 para 2021, o total é 8 + 8 + 3 + 11 = 30.
+
+RESPOSTA_FINAL: 30"
+Q058,rag,2,"Qual foi a variação percentual do número de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) de mulheres residentes em Panelas entre 2022 e 2024, tomando 2022 como base?",17.391304,12.50,alucinacao,"Em Panelas, as internações por transtornos hipertensivos (CID-10 O10 a O16) na faixa ""todas"" foram 24 em 2022 e 27 em 2024. A variação é (27 − 24) / 24 × 100 = 12,50%.
+
+RESPOSTA_FINAL: 12.50"
+Q071,rag,2,"Qual foi a taxa de internações por transtornos hipertensivos na gravidez, parto e puerpério (CID-10 O10 a O16) por 1.000 nascidos vivos em Belém do São Francisco em 2022?",60.810811,54.05,alucinacao,"Em 2022, Belém do São Francisco registrou 16 internações por transtornos hipertensivos (CID-10 O10 a O16) na faixa ""todas"" e 296 nascidos vivos. A taxa é 16 / 296 × 1.000 ≈ 54,05 por 1.000 nascidos vivos.
+
+RESPOSTA_FINAL: 54.05"

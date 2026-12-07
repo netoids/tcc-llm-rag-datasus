@@ -1,0 +1,929 @@
+{
+ "sinasc_2015.parquet": {
+  "arquivo": "sinasc_2015.parquet",
+  "origem": "FTP",
+  "remoto": "DNPE2015.parquet",
+  "lidas": 145024,
+  "gravadas": 145024
+ },
+ "sinasc_2016.parquet": {
+  "arquivo": "sinasc_2016.parquet",
+  "origem": "FTP",
+  "remoto": "DNPE2016.parquet",
+  "lidas": 130733,
+  "gravadas": 130733
+ },
+ "sinasc_2017.parquet": {
+  "arquivo": "sinasc_2017.parquet",
+  "origem": "DadosGov",
+  "remoto": "SINASC_2017.parquet",
+  "lidas": 2923535,
+  "gravadas": 135932
+ },
+ "sinasc_2018.parquet": {
+  "arquivo": "sinasc_2018.parquet",
+  "origem": "DadosGov",
+  "remoto": "SINASC_2018.parquet",
+  "lidas": 2944932,
+  "gravadas": 138317
+ },
+ "sinasc_2019.parquet": {
+  "arquivo": "sinasc_2019.parquet",
+  "origem": "FTP",
+  "remoto": "DNPE2019.parquet",
+  "lidas": 133359,
+  "gravadas": 133359
+ },
+ "sinasc_2020.parquet": {
+  "arquivo": "sinasc_2020.parquet",
+  "origem": "DadosGov",
+  "remoto": "SINASC_2020.parquet",
+  "lidas": 2730145,
+  "gravadas": 128481
+ },
+ "sinasc_2021.parquet": {
+  "arquivo": "sinasc_2021.parquet",
+  "origem": "DadosGov",
+  "remoto": "SINASC_2021.parquet",
+  "lidas": 2677101,
+  "gravadas": 126211
+ },
+ "sinasc_2022.parquet": {
+  "arquivo": "sinasc_2022.parquet",
+  "origem": "DadosGov",
+  "remoto": "SINASC_2022.parquet",
+  "lidas": 2561922,
+  "gravadas": 117437
+ },
+ "sinasc_2023.parquet": {
+  "arquivo": "sinasc_2023.parquet",
+  "origem": "DadosGov",
+  "remoto": "SINASC_2023.parquet",
+  "lidas": 2537576,
+  "gravadas": 116175
+ },
+ "sinasc_2024.parquet": {
+  "arquivo": "sinasc_2024.parquet",
+  "origem": "DadosGov",
+  "remoto": "SINASC_2024.parquet",
+  "lidas": 2389325,
+  "gravadas": 110827
+ },
+ "sih_2015_01.parquet": {
+  "arquivo": "sih_2015_01.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1501.parquet",
+  "lidas": 44063,
+  "gravadas": 647
+ },
+ "sih_2015_02.parquet": {
+  "arquivo": "sih_2015_02.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1502.parquet",
+  "lidas": 41482,
+  "gravadas": 621
+ },
+ "sih_2015_03.parquet": {
+  "arquivo": "sih_2015_03.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1503.parquet",
+  "lidas": 46610,
+  "gravadas": 696
+ },
+ "sih_2015_04.parquet": {
+  "arquivo": "sih_2015_04.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1504.parquet",
+  "lidas": 46490,
+  "gravadas": 649
+ },
+ "sih_2015_05.parquet": {
+  "arquivo": "sih_2015_05.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1505.parquet",
+  "lidas": 47260,
+  "gravadas": 625
+ },
+ "sih_2015_06.parquet": {
+  "arquivo": "sih_2015_06.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1506.parquet",
+  "lidas": 46805,
+  "gravadas": 633
+ },
+ "sih_2015_07.parquet": {
+  "arquivo": "sih_2015_07.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1507.parquet",
+  "lidas": 45755,
+  "gravadas": 770
+ },
+ "sih_2015_08.parquet": {
+  "arquivo": "sih_2015_08.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1508.parquet",
+  "lidas": 46450,
+  "gravadas": 718
+ },
+ "sih_2015_09.parquet": {
+  "arquivo": "sih_2015_09.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1509.parquet",
+  "lidas": 44514,
+  "gravadas": 690
+ },
+ "sih_2015_10.parquet": {
+  "arquivo": "sih_2015_10.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1510.parquet",
+  "lidas": 44387,
+  "gravadas": 797
+ },
+ "sih_2015_11.parquet": {
+  "arquivo": "sih_2015_11.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1511.parquet",
+  "lidas": 44685,
+  "gravadas": 737
+ },
+ "sih_2015_12.parquet": {
+  "arquivo": "sih_2015_12.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1512.parquet",
+  "lidas": 42656,
+  "gravadas": 738
+ },
+ "sih_2016_01.parquet": {
+  "arquivo": "sih_2016_01.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1601.parquet",
+  "lidas": 43928,
+  "gravadas": 716
+ },
+ "sih_2016_03.parquet": {
+  "arquivo": "sih_2016_03.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1603.parquet",
+  "lidas": 45795,
+  "gravadas": 728
+ },
+ "sih_2016_04.parquet": {
+  "arquivo": "sih_2016_04.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1604.parquet",
+  "lidas": 45223,
+  "gravadas": 738
+ },
+ "sih_2016_05.parquet": {
+  "arquivo": "sih_2016_05.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1605.parquet",
+  "lidas": 46872,
+  "gravadas": 797
+ },
+ "sih_2016_06.parquet": {
+  "arquivo": "sih_2016_06.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1606.parquet",
+  "lidas": 46221,
+  "gravadas": 751
+ },
+ "sih_2016_07.parquet": {
+  "arquivo": "sih_2016_07.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1607.parquet",
+  "lidas": 47300,
+  "gravadas": 693
+ },
+ "sih_2016_08.parquet": {
+  "arquivo": "sih_2016_08.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1608.parquet",
+  "lidas": 48002,
+  "gravadas": 734
+ },
+ "sih_2016_09.parquet": {
+  "arquivo": "sih_2016_09.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1609.parquet",
+  "lidas": 46759,
+  "gravadas": 712
+ },
+ "sih_2016_10.parquet": {
+  "arquivo": "sih_2016_10.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1610.parquet",
+  "lidas": 44988,
+  "gravadas": 672
+ },
+ "sih_2016_11.parquet": {
+  "arquivo": "sih_2016_11.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1611.parquet",
+  "lidas": 42505,
+  "gravadas": 595
+ },
+ "sih_2016_12.parquet": {
+  "arquivo": "sih_2016_12.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1612.parquet",
+  "lidas": 42671,
+  "gravadas": 606
+ },
+ "sih_2017_02.parquet": {
+  "arquivo": "sih_2017_02.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1702.parquet",
+  "lidas": 42777,
+  "gravadas": 690
+ },
+ "sih_2017_03.parquet": {
+  "arquivo": "sih_2017_03.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1703.parquet",
+  "lidas": 46986,
+  "gravadas": 835
+ },
+ "sih_2017_04.parquet": {
+  "arquivo": "sih_2017_04.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1704.parquet",
+  "lidas": 46466,
+  "gravadas": 853
+ },
+ "sih_2017_06.parquet": {
+  "arquivo": "sih_2017_06.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1706.parquet",
+  "lidas": 48996,
+  "gravadas": 880
+ },
+ "sih_2017_07.parquet": {
+  "arquivo": "sih_2017_07.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1707.parquet",
+  "lidas": 49060,
+  "gravadas": 893
+ },
+ "sih_2017_08.parquet": {
+  "arquivo": "sih_2017_08.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1708.parquet",
+  "lidas": 49072,
+  "gravadas": 866
+ },
+ "sih_2017_09.parquet": {
+  "arquivo": "sih_2017_09.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1709.parquet",
+  "lidas": 47629,
+  "gravadas": 800
+ },
+ "sih_2017_10.parquet": {
+  "arquivo": "sih_2017_10.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1710.parquet",
+  "lidas": 47041,
+  "gravadas": 766
+ },
+ "sih_2017_11.parquet": {
+  "arquivo": "sih_2017_11.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1711.parquet",
+  "lidas": 45869,
+  "gravadas": 769
+ },
+ "sih_2017_12.parquet": {
+  "arquivo": "sih_2017_12.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1712.parquet",
+  "lidas": 45888,
+  "gravadas": 763
+ },
+ "sih_2018_02.parquet": {
+  "arquivo": "sih_2018_02.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1802.parquet",
+  "lidas": 42594,
+  "gravadas": 724
+ },
+ "sih_2018_04.parquet": {
+  "arquivo": "sih_2018_04.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1804.parquet",
+  "lidas": 48157,
+  "gravadas": 842
+ },
+ "sih_2018_06.parquet": {
+  "arquivo": "sih_2018_06.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1806.parquet",
+  "lidas": 48218,
+  "gravadas": 772
+ },
+ "sih_2018_07.parquet": {
+  "arquivo": "sih_2018_07.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1807.parquet",
+  "lidas": 48180,
+  "gravadas": 852
+ },
+ "sih_2018_08.parquet": {
+  "arquivo": "sih_2018_08.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1808.parquet",
+  "lidas": 49297,
+  "gravadas": 802
+ },
+ "sih_2018_09.parquet": {
+  "arquivo": "sih_2018_09.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1809.parquet",
+  "lidas": 46717,
+  "gravadas": 773
+ },
+ "sih_2018_10.parquet": {
+  "arquivo": "sih_2018_10.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1810.parquet",
+  "lidas": 48171,
+  "gravadas": 858
+ },
+ "sih_2018_11.parquet": {
+  "arquivo": "sih_2018_11.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1811.parquet",
+  "lidas": 46210,
+  "gravadas": 700
+ },
+ "sih_2018_12.parquet": {
+  "arquivo": "sih_2018_12.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1812.parquet",
+  "lidas": 43908,
+  "gravadas": 766
+ },
+ "sih_2019_01.parquet": {
+  "arquivo": "sih_2019_01.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1901.parquet",
+  "lidas": 46340,
+  "gravadas": 870
+ },
+ "sih_2019_03.parquet": {
+  "arquivo": "sih_2019_03.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1903.parquet",
+  "lidas": 47317,
+  "gravadas": 899
+ },
+ "sih_2019_04.parquet": {
+  "arquivo": "sih_2019_04.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1904.parquet",
+  "lidas": 49156,
+  "gravadas": 878
+ },
+ "sih_2019_05.parquet": {
+  "arquivo": "sih_2019_05.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1905.parquet",
+  "lidas": 51443,
+  "gravadas": 926
+ },
+ "sih_2019_06.parquet": {
+  "arquivo": "sih_2019_06.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1906.parquet",
+  "lidas": 49068,
+  "gravadas": 829
+ },
+ "sih_2019_08.parquet": {
+  "arquivo": "sih_2019_08.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1908.parquet",
+  "lidas": 50623,
+  "gravadas": 807
+ },
+ "sih_2019_09.parquet": {
+  "arquivo": "sih_2019_09.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1909.parquet",
+  "lidas": 48911,
+  "gravadas": 849
+ },
+ "sih_2019_10.parquet": {
+  "arquivo": "sih_2019_10.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1910.parquet",
+  "lidas": 50851,
+  "gravadas": 859
+ },
+ "sih_2019_11.parquet": {
+  "arquivo": "sih_2019_11.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1911.parquet",
+  "lidas": 49107,
+  "gravadas": 688
+ },
+ "sih_2019_12.parquet": {
+  "arquivo": "sih_2019_12.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE1912.parquet",
+  "lidas": 46717,
+  "gravadas": 693
+ },
+ "sih_2020_01.parquet": {
+  "arquivo": "sih_2020_01.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2001.parquet",
+  "lidas": 48307,
+  "gravadas": 713
+ },
+ "sih_2020_02.parquet": {
+  "arquivo": "sih_2020_02.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2002.parquet",
+  "lidas": 44232,
+  "gravadas": 690
+ },
+ "sih_2020_03.parquet": {
+  "arquivo": "sih_2020_03.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2003.parquet",
+  "lidas": 44661,
+  "gravadas": 840
+ },
+ "sih_2020_04.parquet": {
+  "arquivo": "sih_2020_04.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2004.parquet",
+  "lidas": 32876,
+  "gravadas": 698
+ },
+ "sih_2020_05.parquet": {
+  "arquivo": "sih_2020_05.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2005.parquet",
+  "lidas": 33907,
+  "gravadas": 683
+ },
+ "sih_2020_06.parquet": {
+  "arquivo": "sih_2020_06.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2006.parquet",
+  "lidas": 36278,
+  "gravadas": 701
+ },
+ "sih_2020_07.parquet": {
+  "arquivo": "sih_2020_07.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2007.parquet",
+  "lidas": 41780,
+  "gravadas": 676
+ },
+ "sih_2020_09.parquet": {
+  "arquivo": "sih_2020_09.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2009.parquet",
+  "lidas": 41155,
+  "gravadas": 767
+ },
+ "sih_2020_10.parquet": {
+  "arquivo": "sih_2020_10.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2010.parquet",
+  "lidas": 41630,
+  "gravadas": 692
+ },
+ "sih_2020_11.parquet": {
+  "arquivo": "sih_2020_11.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2011.parquet",
+  "lidas": 43028,
+  "gravadas": 676
+ },
+ "sih_2020_12.parquet": {
+  "arquivo": "sih_2020_12.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2012.parquet",
+  "lidas": 40974,
+  "gravadas": 724
+ },
+ "sih_2021_01.parquet": {
+  "arquivo": "sih_2021_01.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2101.parquet",
+  "lidas": 41796,
+  "gravadas": 689
+ },
+ "sih_2021_02.parquet": {
+  "arquivo": "sih_2021_02.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2102.parquet",
+  "lidas": 40255,
+  "gravadas": 713
+ },
+ "sih_2021_04.parquet": {
+  "arquivo": "sih_2021_04.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2104.parquet",
+  "lidas": 45068,
+  "gravadas": 729
+ },
+ "sih_2021_05.parquet": {
+  "arquivo": "sih_2021_05.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2105.parquet",
+  "lidas": 49616,
+  "gravadas": 788
+ },
+ "sih_2021_06.parquet": {
+  "arquivo": "sih_2021_06.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2106.parquet",
+  "lidas": 49946,
+  "gravadas": 788
+ },
+ "sih_2021_07.parquet": {
+  "arquivo": "sih_2021_07.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2107.parquet",
+  "lidas": 49080,
+  "gravadas": 762
+ },
+ "sih_2021_08.parquet": {
+  "arquivo": "sih_2021_08.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2108.parquet",
+  "lidas": 48398,
+  "gravadas": 799
+ },
+ "sih_2021_09.parquet": {
+  "arquivo": "sih_2021_09.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2109.parquet",
+  "lidas": 46150,
+  "gravadas": 902
+ },
+ "sih_2021_10.parquet": {
+  "arquivo": "sih_2021_10.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2110.parquet",
+  "lidas": 46592,
+  "gravadas": 806
+ },
+ "sih_2021_11.parquet": {
+  "arquivo": "sih_2021_11.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2111.parquet",
+  "lidas": 48340,
+  "gravadas": 1088
+ },
+ "sih_2022_01.parquet": {
+  "arquivo": "sih_2022_01.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2201.parquet",
+  "lidas": 47999,
+  "gravadas": 923
+ },
+ "sih_2022_02.parquet": {
+  "arquivo": "sih_2022_02.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2202.parquet",
+  "lidas": 46448,
+  "gravadas": 840
+ },
+ "sih_2022_03.parquet": {
+  "arquivo": "sih_2022_03.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2203.parquet",
+  "lidas": 49268,
+  "gravadas": 960
+ },
+ "sih_2022_05.parquet": {
+  "arquivo": "sih_2022_05.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2205.parquet",
+  "lidas": 52130,
+  "gravadas": 1011
+ },
+ "sih_2022_07.parquet": {
+  "arquivo": "sih_2022_07.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2207.parquet",
+  "lidas": 51423,
+  "gravadas": 962
+ },
+ "sih_2022_08.parquet": {
+  "arquivo": "sih_2022_08.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2208.parquet",
+  "lidas": 54230,
+  "gravadas": 872
+ },
+ "sih_2022_09.parquet": {
+  "arquivo": "sih_2022_09.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2209.parquet",
+  "lidas": 49918,
+  "gravadas": 835
+ },
+ "sih_2022_10.parquet": {
+  "arquivo": "sih_2022_10.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2210.parquet",
+  "lidas": 48662,
+  "gravadas": 806
+ },
+ "sih_2022_11.parquet": {
+  "arquivo": "sih_2022_11.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2211.parquet",
+  "lidas": 47880,
+  "gravadas": 840
+ },
+ "sih_2022_12.parquet": {
+  "arquivo": "sih_2022_12.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2212.parquet",
+  "lidas": 53551,
+  "gravadas": 918
+ },
+ "sih_2023_01.parquet": {
+  "arquivo": "sih_2023_01.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2301.parquet",
+  "lidas": 48075,
+  "gravadas": 896
+ },
+ "sih_2023_02.parquet": {
+  "arquivo": "sih_2023_02.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2302.parquet",
+  "lidas": 45610,
+  "gravadas": 776
+ },
+ "sih_2023_03.parquet": {
+  "arquivo": "sih_2023_03.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2303.parquet",
+  "lidas": 53192,
+  "gravadas": 1006
+ },
+ "sih_2023_04.parquet": {
+  "arquivo": "sih_2023_04.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2304.parquet",
+  "lidas": 48784,
+  "gravadas": 895
+ },
+ "sih_2023_06.parquet": {
+  "arquivo": "sih_2023_06.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2306.parquet",
+  "lidas": 51718,
+  "gravadas": 816
+ },
+ "sih_2023_07.parquet": {
+  "arquivo": "sih_2023_07.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2307.parquet",
+  "lidas": 53215,
+  "gravadas": 808
+ },
+ "sih_2023_08.parquet": {
+  "arquivo": "sih_2023_08.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2308.parquet",
+  "lidas": 55523,
+  "gravadas": 964
+ },
+ "sih_2023_09.parquet": {
+  "arquivo": "sih_2023_09.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2309.parquet",
+  "lidas": 49742,
+  "gravadas": 698
+ },
+ "sih_2023_10.parquet": {
+  "arquivo": "sih_2023_10.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2310.parquet",
+  "lidas": 55341,
+  "gravadas": 703
+ },
+ "sih_2023_12.parquet": {
+  "arquivo": "sih_2023_12.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2312.parquet",
+  "lidas": 51827,
+  "gravadas": 749
+ },
+ "sih_2024_01.parquet": {
+  "arquivo": "sih_2024_01.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2401.parquet",
+  "lidas": 50175,
+  "gravadas": 1029
+ },
+ "sih_2024_02.parquet": {
+  "arquivo": "sih_2024_02.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2402.parquet",
+  "lidas": 49364,
+  "gravadas": 1013
+ },
+ "sih_2024_03.parquet": {
+  "arquivo": "sih_2024_03.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2403.parquet",
+  "lidas": 54444,
+  "gravadas": 1216
+ },
+ "sih_2024_04.parquet": {
+  "arquivo": "sih_2024_04.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2404.parquet",
+  "lidas": 58638,
+  "gravadas": 1221
+ },
+ "sih_2024_05.parquet": {
+  "arquivo": "sih_2024_05.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2405.parquet",
+  "lidas": 59502,
+  "gravadas": 1095
+ },
+ "sih_2024_06.parquet": {
+  "arquivo": "sih_2024_06.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2406.parquet",
+  "lidas": 55884,
+  "gravadas": 969
+ },
+ "sih_2024_07.parquet": {
+  "arquivo": "sih_2024_07.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2407.parquet",
+  "lidas": 58769,
+  "gravadas": 948
+ },
+ "sih_2024_10.parquet": {
+  "arquivo": "sih_2024_10.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2410.parquet",
+  "lidas": 58387,
+  "gravadas": 930
+ },
+ "sih_2024_11.parquet": {
+  "arquivo": "sih_2024_11.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2411.parquet",
+  "lidas": 53576,
+  "gravadas": 801
+ },
+ "sih_2024_12.parquet": {
+  "arquivo": "sih_2024_12.parquet",
+  "origem": "FTP",
+  "remoto": "RDPE2412.parquet",
+  "lidas": 53957,
+  "gravadas": 884
+ },
+ "sih_2016_02.parquet": {
+  "arquivo": "sih_2016_02.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE1602.parquet",
+  "lidas": 42944,
+  "gravadas": 670
+ },
+ "sih_2017_01.parquet": {
+  "arquivo": "sih_2017_01.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE1701.parquet",
+  "lidas": 42684,
+  "gravadas": 640
+ },
+ "sih_2017_05.parquet": {
+  "arquivo": "sih_2017_05.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE1705.parquet",
+  "lidas": 50344,
+  "gravadas": 855
+ },
+ "sih_2018_01.parquet": {
+  "arquivo": "sih_2018_01.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE1801.parquet",
+  "lidas": 44807,
+  "gravadas": 795
+ },
+ "sih_2018_03.parquet": {
+  "arquivo": "sih_2018_03.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE1803.parquet",
+  "lidas": 48334,
+  "gravadas": 858
+ },
+ "sih_2018_05.parquet": {
+  "arquivo": "sih_2018_05.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE1805.parquet",
+  "lidas": 50351,
+  "gravadas": 895
+ },
+ "sih_2019_02.parquet": {
+  "arquivo": "sih_2019_02.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE1902.parquet",
+  "lidas": 44356,
+  "gravadas": 790
+ },
+ "sih_2019_07.parquet": {
+  "arquivo": "sih_2019_07.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE1907.parquet",
+  "lidas": 50727,
+  "gravadas": 873
+ },
+ "sih_2020_08.parquet": {
+  "arquivo": "sih_2020_08.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE2008.parquet",
+  "lidas": 41711,
+  "gravadas": 776
+ },
+ "sih_2021_03.parquet": {
+  "arquivo": "sih_2021_03.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE2103.parquet",
+  "lidas": 43045,
+  "gravadas": 761
+ },
+ "sih_2021_12.parquet": {
+  "arquivo": "sih_2021_12.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE2112.parquet",
+  "lidas": 49058,
+  "gravadas": 907
+ },
+ "sih_2022_04.parquet": {
+  "arquivo": "sih_2022_04.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE2204.parquet",
+  "lidas": 49258,
+  "gravadas": 850
+ },
+ "sih_2022_06.parquet": {
+  "arquivo": "sih_2022_06.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE2206.parquet",
+  "lidas": 48562,
+  "gravadas": 1057
+ },
+ "sih_2023_05.parquet": {
+  "arquivo": "sih_2023_05.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE2305.parquet",
+  "lidas": 52657,
+  "gravadas": 819
+ },
+ "sih_2023_11.parquet": {
+  "arquivo": "sih_2023_11.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE2311.parquet",
+  "lidas": 52264,
+  "gravadas": 711
+ },
+ "sih_2024_08.parquet": {
+  "arquivo": "sih_2024_08.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE2408.parquet",
+  "lidas": 59288,
+  "gravadas": 833
+ },
+ "sih_2024_09.parquet": {
+  "arquivo": "sih_2024_09.parquet",
+  "origem": "FTP",
+  "pediu_grupo": false,
+  "remoto": "RDPE2409.parquet",
+  "lidas": 57731,
+  "gravadas": 868
+ }
+}

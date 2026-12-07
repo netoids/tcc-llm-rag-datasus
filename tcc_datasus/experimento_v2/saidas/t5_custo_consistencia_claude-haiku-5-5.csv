@@ -1,0 +1,4 @@
+condicao,respostas,tokens_entrada_medio,tokens_saida_medio,segundos_medio,consistencia
+sem_dados,306,397.4,200.3,1.5,0.99
+contexto,306,62608.4,295.8,1.9,1.0
+rag,306,2362.4,264.4,1.7,1.0

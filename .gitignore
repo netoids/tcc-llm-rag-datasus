@@ -1,0 +1,9 @@
+# Microdados brutos do DATASUS (baixados pelo notebook, seção 2)
+tcc_datasus/raw/
+
+# Ambiente e temporários
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.DS_Store

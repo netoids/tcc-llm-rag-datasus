@@ -1,0 +1,12 @@
+pandas
+numpy
+pyarrow
+scipy
+scikit-learn
+matplotlib
+requests
+anthropic
+pysus            # o experimento usou o PySUS 2.11
+jupyter
+# opcional: só para usar outro provedor compatível com a API da OpenAI (BACKEND = "openai_compat")
+# openai
