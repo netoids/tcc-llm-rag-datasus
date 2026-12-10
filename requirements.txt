@@ -6,7 +6,7 @@ scikit-learn
 matplotlib
 requests
 anthropic
-pysus            # o experimento usou o PySUS 2.11
+pysus==2.11.7    # versão usada no download dos dados do experimento
 jupyter
 # opcional: só para usar outro provedor compatível com a API da OpenAI (BACKEND = "openai_compat")
 # openai

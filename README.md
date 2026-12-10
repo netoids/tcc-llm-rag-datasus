@@ -19,13 +19,15 @@ O trabalho avalia como o acesso a dados abertos do DATASUS altera acertos e aluc
 
 **Principais resultados.** Com a instrução explícita, o modelo acertou as 84 perguntas respondíveis com os dados no contexto ou por RAG, absteve-se em todas sem dados e não alucinou em nenhuma condição. O RAG teve a mesma acurácia do contexto completo com cerca de 26,5 vezes menos tokens de entrada. Com a instrução neutra, o modelo continuou a se abster sem dados e não afirmou nenhum número como resposta final; com dados, o contexto manteve o acerto total e o RAG errou a leitura de duas perguntas (82 de 84, diferença não significativa pelo teste exato de McNemar, p = 0,5).
 
+**Auditoria manual.** Uma amostra estratificada de 61 respostas da rodada explícita (duas por tipo de pergunta em cada condição, mais a única resposta correta sem dados) foi rotulada manualmente antes da consulta aos rótulos automáticos. A concordância foi de 61 em 61 (κ de Cohen = 1,00). Nas perguntas sem resposta, a planilha manual usa o rótulo "correta" onde o rotulador automático usa "abstencao_correta". A leitura das respostas completas mostrou um caso que o critério do valor final não capta: nas três repetições do RAG para Bom Jardim em 2023, o total está certo, mas a justificativa cita a decomposição por faixa etária de 2015. O detalhamento está em `saidas/auditoria_manual_61.csv`.
+
 ## Estrutura do repositório
 
 ```
 TCC_RAG_DATASUS_v2.ipynb              notebook com todo o experimento, com as saídas da execução
 requirements.txt                      dependências para rodar fora do Colab
 tcc_datasus/experimento_v2/
-├── municipios.csv                    185 municípios de PE com código IBGE de 6 dígitos
+├── municipios.csv                    185 municípios de PE com código IBGE de 6 dígitos (ver nota abaixo)
 ├── indicadores.csv / .parquet        tabela de indicadores por município, ano e faixa etária
 ├── perguntas.csv                     as 102 perguntas, com tipo, gabarito e fichas necessárias
 ├── download_corrigido.json           origem de cada arquivo do DATASUS usado
@@ -37,12 +39,15 @@ tcc_datasus/experimento_v2/
     ├── respostas_avaliadas_*.csv     cada resposta da rodada explícita com o rótulo atribuído
     ├── erros_para_inspecao_*.csv     respostas não corretas, para conferência manual
     ├── neutra_para_conferir.csv      respostas da rodada neutra para conferência manual
+    ├── auditoria_manual_61.csv       auditoria manual de 61 respostas: rótulo manual, rótulo automático e observações
     ├── t1 a t6_*.csv                 tabelas da rodada explícita
     ├── t7_*.csv, t8_*.csv            comparação entre as instruções
     └── fig1_*.png, fig2_*.png        figuras
 ```
 
-Os microdados brutos do DATASUS (cerca de 130 arquivos) não estão no repositório por causa do tamanho. O notebook os baixa com o PySUS na seção 2, e `download_corrigido.json` registra a origem de cada um.
+Os microdados brutos do DATASUS (cerca de 130 arquivos) não estão no repositório por causa do tamanho. O notebook os baixa com o PySUS na seção 2 (o download do experimento usou o PySUS 2.11.7), e `download_corrigido.json` registra a origem de cada um.
+
+A lista de municípios em `municipios.csv` foi obtida do repositório público [kelvins/municipios-brasileiros](https://github.com/kelvins/municipios-brasileiros), filtrada para Pernambuco, porque a API de localidades do IBGE não respondia no Google Colab. Os códigos são os do IBGE, reduzidos aos 6 dígitos usados pelo DATASUS. O notebook só consulta a API do IBGE se o arquivo não existir.
 
 ## Como reproduzir
 
